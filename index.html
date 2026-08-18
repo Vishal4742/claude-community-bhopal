@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Claude Community Bhopal — Impact Lab, a civic AI hackathon on Sun, Aug 23">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://claude-community-bhopal.netlify.app/assets/og-card.jpg">
-<script>document.documentElement.className='js';setTimeout(function(){var l=document.getElementById('loader');l&&l.classList.add('done')},2600)</script>
+<script>document.documentElement.className='js';setTimeout(function(){var l=document.getElementById('loader');l&&l.classList.add('done');document.documentElement.classList.add('loaded')},2600)</script>
 
 <script type="application/ld+json">
 {
@@ -89,7 +89,7 @@ body::after{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;o
 .sketch{position:relative}
 .sketch::before{content:"";position:absolute;inset:0;border:2.5px solid var(--ink);filter:url(#rough);pointer-events:none;z-index:3}
 /* pencil accents (thin, soft, sketchy) */
-.pencil{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-linejoin:round;opacity:.5;filter:url(#pencil)}
+.pencil{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;opacity:.5;filter:url(#pencil)}
 
 /* ---------- NAV ---------- */
 nav{position:sticky;top:0;z-index:100;background:var(--clay)}
@@ -289,9 +289,10 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
 
 /* ---------- ANIMATIONS ---------- */
 /* ink strokes that draw themselves */
-.js .draw{stroke-dasharray:1;stroke-dashoffset:1}
+.js .draw{stroke-dasharray:1 1.1;stroke-dashoffset:1.05}
 .js .reveal.in .draw,.js .draw.reveal.in{stroke-dashoffset:0;transition:stroke-dashoffset 1.2s cubic-bezier(.6,0,.15,1)}
-.js .hero .draw{animation:draw 1.1s cubic-bezier(.6,0,.15,1) .2s forwards}
+.js .hero .draw{animation:draw 1.1s cubic-bezier(.6,0,.15,1) .35s forwards;animation-play-state:paused}
+.js.loaded .hero .draw{animation-play-state:running}
 .js .hero .uword .draw{animation-delay:.55s}
 @keyframes draw{to{stroke-dashoffset:0}}
 /* hero art gently floats */
@@ -377,6 +378,7 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
 
 @media(max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:20px;min-height:0;padding:48px 0 20px;text-align:center}
+  .swoosh{display:none}
   .hero p{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}
   .hero-art{max-width:420px;margin:10px auto 0}
   .exp-row{grid-template-columns:repeat(2,1fr);gap:36px 20px}
@@ -419,7 +421,7 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
 <!-- ===== NAV ===== -->
 <nav>
   <div class="nav-inner">
-    <a href="#top" class="brand"><img src="assets/claude-logo.png" alt="Claude" width="482" height="104"><span class="city">Bhopal</span></a>
+    <a href="#top" class="brand"><img src="assets/claude-logo-ink.png" alt="Claude" width="482" height="104"><span class="city">Bhopal</span></a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     <div class="nav-links" id="navLinks">
       <a href="#detail">The Impact Lab</a>
@@ -865,7 +867,7 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
 <!-- ===== FOOTER ===== -->
 <footer>
   <div class="wrap foot">
-    <a href="#top" class="brand" style="gap:10px"><img src="assets/claude-logo.png" alt="Claude" width="482" height="104"><span class="foot-tag">Bhopal</span></a>
+    <a href="#top" class="brand" style="gap:10px"><img src="assets/claude-logo-ink.png" alt="Claude" width="482" height="104"><span class="foot-tag">Bhopal</span></a>
     <div class="foot-links">
       <a href="#join">Register</a>
       <a href="#past">Past events</a>
@@ -1108,7 +1110,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   const loader=document.getElementById('loader');
   if(loader){
     const t0=performance.now();
-    const done=()=>loader.classList.add('done');
+    const done=()=>{loader.classList.add('done');document.documentElement.classList.add('loaded')};
     addEventListener('load',()=>setTimeout(done,Math.max(0,450-(performance.now()-t0))));
     setTimeout(done,2200); // never hold the page hostage
   }
