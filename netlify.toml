@@ -2,8 +2,18 @@
 [build]
   publish = "."
 
-# Long cache for images/icons; HTML stays fresh by default
+# Baseline security headers for every response
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Long cache for images/icons; HTML stays fresh by default.
+# stale-while-revalidate lets returning visitors use the cached copy
+# instantly while the browser refreshes it in the background.
 [[headers]]
   for = "/assets/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=604800, stale-while-revalidate=2592000"

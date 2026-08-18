@@ -23,14 +23,14 @@
 <meta property="og:image:alt" content="Claude Community Bhopal — Impact Lab, a civic AI hackathon on Sun, Aug 23">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://claude-community-bhopal.netlify.app/assets/og-card.jpg">
-<script>document.documentElement.className='js';setTimeout(function(){var l=document.getElementById('loader');l&&l.classList.add('done');document.documentElement.classList.add('loaded')},2600)</script>
+<script>document.documentElement.className='js';setTimeout(function(){var l=document.getElementById('loader');l&&l.classList.add('done');document.documentElement.classList.add('loaded')},1500)</script>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Event",
   "name": "Bhopal | Claude Code Impact Lab",
-  "description": "A free full-day civic AI hackathon by the Claude community in Bhopal. Teams form on the day, take on a real civic challenge, prototype with Claude, and present to a judging panel.",
+  "description": "A free full-day civic AI hackathon by the Claude community in Bhopal. Teams form on the day, take on a real civic challenge, prototype with Claude, and present to a judging panel. Exact venue is shared with confirmed registrants.",
   "url": "https://claude-community-bhopal.netlify.app/",
   "image": ["https://claude-community-bhopal.netlify.app/assets/og-card.jpg"],
   "startDate": "2026-08-23T09:00:00+05:30",
@@ -40,13 +40,14 @@
   "isAccessibleForFree": true,
   "location": {
     "@type": "Place",
-    "name": "Bhopal — venue shared with confirmed registrants",
+    "name": "Bhopal",
     "address": {"@type": "PostalAddress", "addressLocality": "Bhopal", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}
   },
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "url": "https://luma.com/claude-af61", "availability": "https://schema.org/InStock"},
   "organizer": {
     "@type": "Organization",
     "name": "Claude Community Bhopal",
+    "url": "https://claude-community-bhopal.netlify.app/",
     "sameAs": ["https://t.me/tog_guild", "https://www.instagram.com/theoriginguild", "https://x.com/og_guild", "https://www.linkedin.com/company/theoriginguild"]
   }
 }
@@ -71,6 +72,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+#top,#detail,#expect,#join,#faq,#stats,#city,#mascot,#crew,#past,#vista{scroll-margin-top:90px}
 body{background:var(--clay);color:var(--ink);font-family:var(--ui);-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
 ::selection{background:var(--ink);color:var(--clay)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -124,7 +126,7 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.5px;bac
 
 /* ---------- HERO ---------- */
 .hero{position:relative;overflow:hidden;border-bottom:2.5px solid var(--ink)}
-.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:calc(100vh - 61px);padding:40px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:calc(100vh - 78px);padding:40px 0}
 .badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--hand);font-size:19px;font-weight:700;color:var(--ink);padding:6px 16px;position:relative;margin-bottom:24px}
 .badge::before{content:"";position:absolute;inset:0;border:2.5px solid var(--ink);filter:url(#rough)}
 .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(3.2rem,8vw,6.2rem);line-height:.92;letter-spacing:-.02em;position:relative}
@@ -154,10 +156,14 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.5px;bac
 .pc:hover{transform:rotate(0) translateY(-8px)!important}
 .pc::before{content:"";position:absolute;top:-13px;left:50%;width:76px;height:24px;background:var(--clay);opacity:.55;transform:translateX(-50%) rotate(-4deg);z-index:2}
 .pc-grid>.reveal:nth-child(even) .pc::before{transform:translateX(-50%) rotate(3deg)}
-.pc img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border:2px solid var(--ink);filter:sepia(.14) saturate(.92) contrast(1.03)}
+.pc img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;border:2px solid var(--ink);filter:sepia(.14) saturate(.92) contrast(1.03)}
 .pc figcaption{font-family:var(--hand);font-size:20px;font-weight:700;text-align:center;padding:9px 0 6px}
+/* postmark, half over the photo corner like a cancellation stamp */
+.pmk{position:absolute;top:16px;right:14px;z-index:2;width:56px;height:56px;border:2px solid var(--ink);border-radius:50%;filter:url(#rough2);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);opacity:.55;transform:rotate(-12deg);pointer-events:none}
+.pmk b{font-weight:400;font-size:12px;line-height:1.1}
+.pc-grid>.reveal:nth-child(even) .pmk{transform:rotate(9deg)}
 @media(max-width:900px){.pc-grid{grid-template-columns:repeat(2,1fr);gap:26px 20px}}
-@media(max-width:640px){.pc-grid{gap:22px 14px}.pc figcaption{font-size:17px}}
+@media(max-width:640px){.pc-grid{gap:22px 14px}.pc figcaption{font-size:17px}.pmk{width:44px;height:44px;font-size:7px;top:12px;right:10px}.pmk b{font-size:10px}}
 
 /* ---------- WHAT TO EXPECT ---------- */
 #expect{background:var(--clay-2);border-bottom:2.5px solid var(--ink);padding:66px 0}
@@ -176,7 +182,7 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.5px;bac
 .faq-list details{border:2.5px solid var(--ink);border-radius:12px;background:var(--cream);margin-bottom:14px;overflow:hidden}
 .faq-list summary{cursor:pointer;list-style:none;padding:17px 22px;font-family:var(--serif);font-weight:500;font-size:1.14rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
 .faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary::after{content:"+";font-family:var(--mono);font-weight:400;font-size:1.55rem;line-height:1;color:var(--clay-deep);transition:transform .25s}
+.faq-list summary::after{content:"+";content:"+"/"";font-family:var(--mono);font-weight:400;font-size:1.55rem;line-height:1;color:var(--clay-deep);transition:transform .25s}
 .faq-list details[open] summary::after{transform:rotate(45deg)}
 .faq-list details p{padding:0 22px 20px;font-size:1.02rem;line-height:1.6;color:var(--ink-2);max-width:62ch}
 .faq-list p a{border-bottom:2px solid var(--clay-deep);font-weight:600}
@@ -267,7 +273,7 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.5px;bac
 
 /* ---------- PRELOADER ---------- */
 #loader{display:none}
-.js #loader{position:fixed;inset:0;z-index:10000;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:opacity .55s ease,visibility .55s ease}
+.js #loader{position:fixed;inset:0;z-index:10000;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:opacity .3s ease,visibility .3s ease}
 #loader.done{opacity:0;visibility:hidden}
 .loader-spark{font-size:56px;line-height:1;color:var(--clay);animation:loadSpin 1.6s linear infinite}
 .loader-word{font-family:var(--hand);font-size:26px;font-weight:700;color:var(--ink)}
@@ -374,6 +380,7 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
   .js .ev.reveal{opacity:1!important;transition:none!important}
   .nav-links{transition:none!important}
   .pc{transition:none}
+  .btn,.btn .arrow,.exp .ic,.ev-tab,.faq-list summary::after{transition:none!important}
 }
 
 @media(max-width:900px){
@@ -399,6 +406,11 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
 @media print{
   .js .reveal,.js .ev.reveal{opacity:1!important;transform:none!important}
   body::after,#loader,.ticker,.clawd,.nav-toggle{display:none!important}
+  .js .draw{stroke-dashoffset:0!important;animation:none!important;transition:none!important}
+  #join,#stats,#mascot,#vista,footer{background:none!important;color:#191714!important}
+  #vista{background-image:none!important}#vista::before{display:none}
+  #join h2,#join h2 .it,.join-meta,.join-alt,#vista h2,#vista h2 .it,.vista-sub,.mascot-name,.mascot-name .it,.mascot-sub,.mascot-bio,.stat b,.stat span{color:#191714!important}
+  .btn-dark,.btn-cream,.chip.solid,.nav-cta,.join-alt a,.foot-links a,.foot-tag{color:#191714!important}
 }
 </style>
 </head>
@@ -445,7 +457,7 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
       </span></h1>
       <p>The Claude community in Bhopal — meetups, workshops, and the people building with AI.</p>
       <div class="hero-actions">
-        <a href="#join" class="btn btn-dark"><span>Reserve your spot</span> <span class="arrow">↗</span></a>
+        <a href="#join" class="btn btn-dark"><span>Reserve your spot</span> <span class="arrow" aria-hidden="true">↗</span></a>
         <a href="#detail" class="btn btn-line"><span>What's it about</span></a>
       </div>
     </div>
@@ -592,8 +604,8 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
         <span class="ev-date">Sun, Aug 23 · 9:00 AM – 7:00 PM IST</span>
         <h3 class="ev-title">Bhopal | Claude Code Impact Lab</h3>
         <p class="ev-desc">A full-day civic AI hackathon. Team up on the day, take on a real Bhopal civic challenge, prototype a solution with Claude and demo it to judges. Builders, designers, students, researchers and founders all welcome.</p>
-        <a href="https://luma.com/claude-af61" class="btn btn-dark" target="_blank" rel="noopener"><span>Reserve a seat</span> <span class="arrow">↗</span></a>
-        <span class="ev-note">Approval required · the venue is emailed once you're confirmed</span>
+        <a href="https://luma.com/claude-af61" class="btn btn-dark" target="_blank" rel="noopener"><span>Reserve a seat</span> <span class="arrow" aria-hidden="true">↗</span></a>
+        <span class="ev-note">Approval required · confirmed registrants get the venue by email a day or two before</span>
       </article>
     </div>
     <p class="join-alt reveal">Can't make it? <a href="https://t.me/tog_guild" target="_blank" rel="noopener">Join the Telegram</a> — vol. 07 is announced there first.</p>
@@ -658,10 +670,10 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
   <div class="wrap">
     <h2 class="kicker reveal"><span aria-hidden="true">✻</span> postcards from home</h2>
     <div class="pc-grid">
-      <div class="reveal"><figure class="pc"><img src="assets/lake-sunset.jpg" alt="Sunset over the Upper Lake from VIP Road, Bhopal" width="640" height="800" loading="lazy"><figcaption>Sunset on Bada Talab</figcaption></figure></div>
-      <div class="reveal"><figure class="pc"><img src="assets/boat-club.jpg" alt="Boats and geese at the Bhopal Boat Club" width="640" height="800" loading="lazy"><figcaption>Boat Club mornings</figcaption></figure></div>
-      <div class="reveal"><figure class="pc"><img src="assets/bhojpur-temple.jpg" alt="Bhojeshwar Temple at Bhojpur" width="640" height="800" loading="lazy"><figcaption>Raja Bhoj's Bhojeshwar</figcaption></figure></div>
-      <div class="reveal"><figure class="pc"><img src="assets/raja-bhoj-setu.jpg" alt="Raja Bhoj Setu cable-stayed bridge over the lake" width="640" height="800" loading="lazy"><figcaption>Raja Bhoj Setu</figcaption></figure></div>
+      <div class="reveal"><figure class="pc"><span class="pmk" aria-hidden="true">Bhopal<b>✻</b></span><img src="assets/lake-sunset.jpg" alt="Sunset over the Upper Lake from VIP Road, Bhopal" width="640" height="800" loading="lazy"><figcaption>Sunset on Bada Talab</figcaption></figure></div>
+      <div class="reveal"><figure class="pc"><span class="pmk" aria-hidden="true">Bhopal<b>✻</b></span><img src="assets/boat-club.jpg" alt="Boats and geese at the Bhopal Boat Club" width="640" height="800" loading="lazy"><figcaption>Boat Club mornings</figcaption></figure></div>
+      <div class="reveal"><figure class="pc"><span class="pmk" aria-hidden="true">Bhopal<b>✻</b></span><img src="assets/bhojpur-temple.jpg" alt="Bhojeshwar Temple at Bhojpur" width="640" height="800" loading="lazy"><figcaption>Raja Bhoj's Bhojeshwar</figcaption></figure></div>
+      <div class="reveal"><figure class="pc"><span class="pmk" aria-hidden="true">Bhopal<b>✻</b></span><img src="assets/raja-bhoj-setu.jpg" alt="Raja Bhoj Setu cable-stayed bridge over the lake" width="640" height="800" loading="lazy"><figcaption>Raja Bhoj Setu</figcaption></figure></div>
     </div>
     <p class="past-note reveal" style="margin-top:36px">The City of Lakes, building with Claude <span aria-hidden="true">✻</span></p>
   </div>
@@ -812,40 +824,40 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
     <h2 class="kicker reveal"><span aria-hidden="true">✻</span> the story so far</h2>
     <div class="tl">
       <div class="tl-item reveal">
-        <img class="tl-cover" src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/event-covers/vc/c8cf9a09-39da-4707-a860-835fc1d9c99d.png" alt="Claude Code for Builders event cover" width="400" height="400" loading="lazy">
+        <img class="tl-cover" src="assets/cover-vol01.jpg" alt="Claude Code for Builders event cover" width="400" height="400" loading="lazy">
         <span class="tl-date">Sun, Mar 1, 2026 · Bhopal</span>
         <h3 class="tl-title">Claude Code for Builders<span class="tl-tag">vol. 01</span></h3>
         <p class="tl-desc">Where it all started — walkthroughs, live demos, and a Q&amp;A with an Anthropic team member.</p>
-        <a class="tl-link" href="https://luma.com/hphplrbx" target="_blank" rel="noopener">See the event ↗</a>
+        <a class="tl-link" href="https://luma.com/hphplrbx" target="_blank" rel="noopener">See the event <span aria-hidden="true">↗</span></a>
       </div>
       <div class="tl-item reveal">
-        <img class="tl-cover" src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/api-uploads/ay/01cb8bc6-aad5-4599-9edb-99566793751a.png" alt="Claude Meetup event cover" width="400" height="400" loading="lazy">
+        <img class="tl-cover" src="assets/cover-vol02.jpg" alt="Claude Meetup event cover" width="400" height="400" loading="lazy">
         <span class="tl-date">Sun, Jul 12, 2026 · Bhopal</span>
         <h3 class="tl-title">Claude Meetup<span class="tl-tag">vol. 02</span></h3>
         <p class="tl-desc">Developers and AI enthusiasts exploring Claude's capabilities, practical applications, and each other's projects.</p>
-        <a class="tl-link" href="https://luma.com/claude-18gk" target="_blank" rel="noopener">See the event ↗</a>
+        <a class="tl-link" href="https://luma.com/claude-18gk" target="_blank" rel="noopener">See the event <span aria-hidden="true">↗</span></a>
       </div>
       <div class="tl-item reveal">
-        <img class="tl-cover" src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/event-social/0c/4504c1f6-f369-4e5a-a2ae-57d7c431107c.png" alt="Claude Community Conversation event cover" width="400" height="400" loading="lazy">
+        <img class="tl-cover" src="assets/cover-vol03.jpg" alt="Claude Community Conversation event cover" width="400" height="400" loading="lazy">
         <span class="tl-date">Sun, Jul 26, 2026 · Bhopal</span>
         <h3 class="tl-title">Claude Community Conversation<span class="tl-tag">vol. 03</span></h3>
         <p class="tl-desc">Small-group talks on what it means to build with AI in 2026 — no panels, no pitches, and 168 signed up.</p>
-        <a class="tl-link" href="https://luma.com/claude-w1nu" target="_blank" rel="noopener">See the event ↗</a>
+        <a class="tl-link" href="https://luma.com/claude-w1nu" target="_blank" rel="noopener">See the event <span aria-hidden="true">↗</span></a>
       </div>
       <div class="tl-item reveal">
         <span class="tl-date">Sun, Aug 2, 2026 · BIBA, Bhopal</span>
         <h3 class="tl-title">Getting Started with Claude &amp; Claude Code<span class="tl-tag">vol. 04</span></h3>
         <p class="tl-desc">Hands-on intro to the Claude ecosystem — Claude.ai, Claude Code, the API and MCP — with live demos and Q&amp;A.</p>
-        <a class="tl-link" href="https://luma.com/claude-9g93" target="_blank" rel="noopener">See the event ↗</a>
+        <a class="tl-link" href="https://luma.com/claude-9g93" target="_blank" rel="noopener">See the event <span aria-hidden="true">↗</span></a>
       </div>
       <div class="tl-item reveal">
         <span class="tl-date">Wed, Aug 5, 2026 · Bhopal</span>
         <h3 class="tl-title">Claude Code Workshop<span class="tl-tag">vol. 05</span></h3>
         <p class="tl-desc">A deeper hands-on Claude Code session with Aniket Sahu &amp; Vishal Kumar — from the basics to building something real.</p>
-        <a class="tl-link" href="https://luma.com/claude-7myk" target="_blank" rel="noopener">See the event ↗</a>
+        <a class="tl-link" href="https://luma.com/claude-7myk" target="_blank" rel="noopener">See the event <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <p class="past-note reveal">Next up: Impact Lab, Aug 23 — <a href="#join">grab a seat ↑</a></p>
+    <p class="past-note reveal">Next up: Impact Lab, Aug 23 — <a href="#join">grab a seat <span aria-hidden="true">↑</span></a></p>
   </div>
 </section>
 
@@ -858,7 +870,7 @@ footer{background:var(--ink);color:var(--cream);padding:40px 0;border-top:2px da
     <span class="label reveal"><span aria-hidden="true">✻</span> from the city of lakes</span>
     <h2 class="reveal">A thousand-year-old city, <span class="it">building what's next.</span></h2>
     <p class="vista-sub reveal">Raja Bhoj built a temple and a lake — we're building with AI.</p>
-    <a href="#join" class="btn btn-cream reveal"><span>Join the Impact Lab</span> <span class="arrow">↗</span></a>
+    <a href="#join" class="btn btn-cream reveal"><span>Join the Impact Lab</span> <span class="arrow" aria-hidden="true">↗</span></a>
   </div>
 </section>
 
@@ -959,7 +971,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 
 <!-- pixel-art Claude mascot, brought to life with GSAP -->
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script src="assets/gsap.min.js"></script>
 <script>
 (function(){
   if(typeof gsap==='undefined')return;
@@ -1111,8 +1123,8 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   if(loader){
     const t0=performance.now();
     const done=()=>{loader.classList.add('done');document.documentElement.classList.add('loaded')};
-    addEventListener('load',()=>setTimeout(done,Math.max(0,450-(performance.now()-t0))));
-    setTimeout(done,2200); // never hold the page hostage
+    addEventListener('DOMContentLoaded',()=>setTimeout(done,Math.max(0,150-(performance.now()-t0))));
+    setTimeout(done,1200); // never hold the page hostage
   }
   // stats count up when they scroll into view
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
