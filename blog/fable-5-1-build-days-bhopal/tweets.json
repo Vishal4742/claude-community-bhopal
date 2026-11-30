@@ -58,9 +58,9 @@
   "anchor_post_id": "2098138736642933143",
   "keyword": "bhopal",
   "first_captured_at_utc": "2026-09-11T07:12:00Z",
-  "captured_at_utc": "2026-11-30T16:12:00Z",
-  "captured_at_ist": "2026-11-30 21:42 IST",
-  "captured_at_pretty": "9:42 pm IST on November 30",
+  "captured_at_utc": "2026-11-30T19:15:00Z",
+  "captured_at_ist": "2026-12-01 00:45 IST",
+  "captured_at_pretty": "12:45 am IST on December 1",
   "counts": {
    "posts_total": 2573,
    "posts_matching_keyword": 974,
@@ -68,63 +68,76 @@
    "posts_from_conversations": 1455
   },
   "expand": {
-   "last_run_utc": "2026-11-30T16:12:24Z",
+   "last_run_utc": "2026-11-30T19:15:44Z",
    "pages_opened": 40,
    "pages_left": 681,
    "blocked": false,
    "not_posts": [
     "2098138556468490240",
     "2098148039500365824",
-    "2098251987045548032",
-    "2098253857021407232",
-    "2098259212774395905",
-    "2098275528507822080",
+    "2098158334771920896",
+    "2098229293872820224",
+    "2098267942333161472",
+    "2098289183123214336",
     "2098303539386986497",
-    "2098316200732479488",
-    "2098319021670322177",
-    "2098320564406669312",
-    "2098324275740708864",
-    "2098326723624603648",
-    "2098338185298513921",
-    "2098362431164895232",
+    "2098336770354290688",
+    "2098336793892687872",
+    "2098345121796567040",
+    "2098362774967681024",
+    "2098369664594432000",
+    "2098381189405159424",
     "2098383727311429632",
-    "2098385845795663873",
-    "2098401769152036864",
-    "2098402148510015489",
-    "2098439290019811328",
-    "2098472678864904192",
-    "2098529840320438272",
-    "2098537083493294080",
-    "2098544367787216896",
-    "2098631756291493888",
-    "2100562685821865984",
+    "2098383926888951808",
+    "2098397089386647552",
+    "2098408806380433408",
+    "2098423959012454400",
+    "2098428227236900865",
+    "2098440204172570624",
+    "2098441847152746496",
+    "2098447447953723392",
+    "2099119085066096640",
+    "2099167033636327424",
+    "2099167033657282560",
+    "2099167033825087488",
+    "2099167033850245120",
+    "2099517861202931712",
+    "2100146823063293953",
+    "2100189247215124480",
     "2100992130722533377",
-    "2101601087816134657",
-    "2101745127714942976",
-    "2105346792879431680",
-    "2106384695252623360",
+    "2101182411644293120",
+    "2101628856893665280",
+    "2101628892754919424",
+    "2101628911323152385",
+    "2101628939089412096",
+    "2101643895486734336",
+    "2102623638839345152",
+    "2103692470332854272",
+    "2104190592612003840",
+    "2104971704221171712",
+    "2106669263767658497",
+    "2106670967363981312",
+    "2108110310204964864",
     "2108226850707435522",
-    "2109595560764481536",
-    "2109599242574815232",
-    "2109613392898240513",
+    "2108672254213320705",
+    "2109364462973333504",
+    "2111463315054743552",
     "2111932086760382464",
-    "2112626291463847937",
-    "2112887377865981952",
-    "2115368580674105344",
-    "2116088154705031168",
-    "2116587269347999744",
-    "2117725560474615808",
-    "2117948847670657024",
-    "2118635478106718208",
+    "2112764765533769728",
+    "2113256592707858432",
+    "2115463010915692544",
+    "2117877711939215360",
     "2119343626883067904",
     "2119350359072391169",
-    "2119829231647727620",
-    "2120773323273756673",
-    "2120870079550431232",
-    "2121086758708543489",
-    "2123998998109597696",
-    "2125422937910194176",
+    "2119841756447686656",
+    "2122355986950397952",
+    "2122814539393806337",
+    "2124210636162998272",
+    "2124703989388492800",
+    "2126164791869968385",
+    "2126243489667059712",
+    "2126263659366359040",
     "2126452000082862080",
+    "2126562347758002176",
     "2126653866502402049",
     "2127128603611877376"
    ]
@@ -138,7 +151,7 @@
     "name": "Claude",
     "handle": "claudeai",
     "verified": true,
-    "followers": 2121059,
+    "followers": 2121317,
     "profile_image": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T19:57:11Z",
@@ -150,12 +163,12 @@
    "text_raw": "Fable 5.1 Build Days start this week. The Claude community is hosting buildathons in cities all around the world from September 11–25. Bring a problem, an idea, or just show up and see what's possible.\n\nRSVP at https://t.co/AjMK4OHHBV https://t.co/0U8lcqsdrq",
    "lang": "en",
    "metrics": {
-    "likes": 5134,
-    "reposts": 383,
+    "likes": 5133,
+    "reposts": 382,
     "replies": 668,
     "quotes": 566,
     "bookmarks": 1323,
-    "views": 2145121
+    "views": 2145142
    },
    "urls": [
     "https://luma.com/claudecommunity?tag=build%20day"
@@ -224,7 +237,7 @@
    "found_under": "2098138736642933143",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -236,7 +249,7 @@
     "name": "Jabbar Digital",
     "handle": "Jabbar_Digital",
     "verified": false,
-    "followers": 2476,
+    "followers": 2457,
     "profile_image": "https://pbs.twimg.com/profile_images/2093628214367182848/HsOvk0Sr_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T19:59:30Z",
@@ -459,7 +472,7 @@
     "name": "sam",
     "handle": "brainzcode",
     "verified": true,
-    "followers": 2134,
+    "followers": 2133,
     "profile_image": "https://pbs.twimg.com/profile_images/2105778821479735297/L00BrkTO_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:01:45Z",
@@ -579,7 +592,7 @@
     "name": "Gracious",
     "handle": "GraciousVik",
     "verified": true,
-    "followers": 580,
+    "followers": 577,
     "profile_image": "https://pbs.twimg.com/profile_images/2101681277250256896/_wgWTsEr_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:03:53Z",
@@ -737,7 +750,7 @@
     "name": "Lukhanyo🇿🇦",
     "handle": "Lukhanyo_19",
     "verified": false,
-    "followers": 712,
+    "followers": 713,
     "profile_image": "https://pbs.twimg.com/profile_images/1910244001027919872/HjTcqgTt_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:05:50Z",
@@ -814,7 +827,7 @@
     "name": "Veritas Libertas",
     "handle": "VeritasLiberta8",
     "verified": true,
-    "followers": 2220,
+    "followers": 2217,
     "profile_image": "https://pbs.twimg.com/profile_images/2123014961563643904/n8jSbQHt_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:08:57Z",
@@ -939,7 +952,7 @@
     "name": "Peter Dedene",
     "handle": "dedene",
     "verified": true,
-    "followers": 10348,
+    "followers": 10350,
     "profile_image": "https://pbs.twimg.com/profile_images/1965356634265231360/uuA7GM-q_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:11:25Z",
@@ -986,7 +999,7 @@
     "name": "Ansar H",
     "handle": "theansarh",
     "verified": false,
-    "followers": 846,
+    "followers": 845,
     "profile_image": "https://pbs.twimg.com/profile_images/2055734949899337728/z__HKX4w_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:11:49Z",
@@ -1248,7 +1261,7 @@
     "name": "Hiranmaya",
     "handle": "CreatorGod007",
     "verified": true,
-    "followers": 583,
+    "followers": 582,
     "profile_image": "https://pbs.twimg.com/profile_images/2023325516745543680/b85peGKA_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:16:39Z",
@@ -1296,7 +1309,7 @@
     "name": "Ado",
     "handle": "adocomplete",
     "verified": true,
-    "followers": 37139,
+    "followers": 37142,
     "profile_image": "https://pbs.twimg.com/profile_images/2006485392326004737/EMUfrfo8_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:18:46Z",
@@ -1434,7 +1447,7 @@
     "name": "RUNA rui",
     "handle": "rui_e77o",
     "verified": false,
-    "followers": 611,
+    "followers": 609,
     "profile_image": "https://pbs.twimg.com/profile_images/2113540839742074880/3eATL8aQ_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:21:47Z",
@@ -1509,7 +1522,7 @@
     "name": "Dr. Datta M.D. (Radiology) ✈️ Chicago @RSNA",
     "handle": "DrDatta_AIIMS",
     "verified": true,
-    "followers": 34715,
+    "followers": 34717,
     "profile_image": "https://pbs.twimg.com/profile_images/1997843893107539968/0idfWvcj_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:22:53Z",
@@ -1526,7 +1539,7 @@
     "replies": 72,
     "quotes": 15,
     "bookmarks": 193,
-    "views": 196957
+    "views": 196978
    },
    "urls": [],
    "hashtags": [],
@@ -1825,7 +1838,7 @@
    "found_under": "2098138736642933143",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 4,
     "found": 0
    }
@@ -1837,7 +1850,7 @@
     "name": "ObaisHim",
     "handle": "ObaiBiOlorun",
     "verified": false,
-    "followers": 1065,
+    "followers": 1066,
     "profile_image": "https://pbs.twimg.com/profile_images/1973463331701731328/Cf3zVuM-_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:29:40Z",
@@ -1920,7 +1933,7 @@
     "name": "Wall Street Stocks",
     "handle": "WallStStocksAI",
     "verified": true,
-    "followers": 835,
+    "followers": 833,
     "profile_image": "https://pbs.twimg.com/profile_images/2101062079981432832/mjotMjFR_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:34:09Z",
@@ -1962,7 +1975,7 @@
     "name": "Kedar Vartak",
     "handle": "kdrvrtk",
     "verified": true,
-    "followers": 519,
+    "followers": 518,
     "profile_image": "https://pbs.twimg.com/profile_images/2098383727311429632/kYgE5iq3_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:34:10Z",
@@ -1974,12 +1987,12 @@
    "text_raw": "The Anthropic team is brilliant! Out of all the places in India, they decided to host the Fable buildathon only in Bhopal https://t.co/u8Gv2r4ugd",
    "lang": "en",
    "metrics": {
-    "likes": 4978,
+    "likes": 4977,
     "reposts": 82,
     "replies": 238,
     "quotes": 95,
-    "bookmarks": 341,
-    "views": 316626
+    "bookmarks": 342,
+    "views": 316633
    },
    "urls": [],
    "hashtags": [],
@@ -2149,7 +2162,7 @@
     "name": "سامي المحيميد | مستشار تطوير أعمال",
     "handle": "SamiBizConsult",
     "verified": true,
-    "followers": 11659,
+    "followers": 11650,
     "profile_image": "https://pbs.twimg.com/profile_images/2083343047983587329/7fCESyIt_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:37:56Z",
@@ -2162,10 +2175,10 @@
    "lang": "ar",
    "metrics": {
     "likes": 49,
-    "reposts": 12,
+    "reposts": 10,
     "replies": 2,
     "quotes": 0,
-    "bookmarks": 50,
+    "bookmarks": 49,
     "views": 11005
    },
    "urls": [],
@@ -2191,7 +2204,7 @@
     "name": "Kedar Vartak",
     "handle": "kdrvrtk",
     "verified": true,
-    "followers": 519,
+    "followers": 518,
     "profile_image": "https://pbs.twimg.com/profile_images/2098383727311429632/kYgE5iq3_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:39:42Z",
@@ -2233,7 +2246,7 @@
     "name": "Doug Standley",
     "handle": "DougStandley",
     "verified": true,
-    "followers": 3090,
+    "followers": 3091,
     "profile_image": "https://pbs.twimg.com/profile_images/2074218838330421248/dGJidozc_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:53:00Z",
@@ -2493,7 +2506,7 @@
     "name": "Logan Winn, MBA",
     "handle": "LoganWinns",
     "verified": false,
-    "followers": 609,
+    "followers": 608,
     "profile_image": "https://pbs.twimg.com/profile_images/2115936199030554624/365ZvMER_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T21:08:35Z",
@@ -2582,7 +2595,7 @@
     "name": "Steven Cheng",
     "handle": "stevencheng",
     "verified": true,
-    "followers": 9786,
+    "followers": 9781,
     "profile_image": "https://pbs.twimg.com/profile_images/2111627348323999744/bkFpiCUy_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T21:13:37Z",
@@ -2623,7 +2636,7 @@
     "name": "Abhijeet Singh",
     "handle": "AbhijeetWH",
     "verified": false,
-    "followers": 891,
+    "followers": 890,
     "profile_image": "https://pbs.twimg.com/profile_images/2074096662587527168/KglWbsSE_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T21:15:05Z",
@@ -2658,7 +2671,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -2920,7 +2933,7 @@
     "name": "Gagandeep Singh Sapra",
     "handle": "TheBigGeek",
     "verified": true,
-    "followers": 7344,
+    "followers": 7343,
     "profile_image": "https://pbs.twimg.com/profile_images/2068660111904755712/2fXpYoE3_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T21:44:58Z",
@@ -3002,7 +3015,7 @@
     "name": "kocer",
     "handle": "kocer_eth",
     "verified": true,
-    "followers": 5513,
+    "followers": 5518,
     "profile_image": "https://pbs.twimg.com/profile_images/2124483972679770112/dmL-o0gW_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T21:50:23Z",
@@ -3283,7 +3296,7 @@
     "name": "jaimin patel",
     "handle": "jpatel3",
     "verified": true,
-    "followers": 366,
+    "followers": 367,
     "profile_image": "https://pbs.twimg.com/profile_images/1465529815952465926/qmlr5V7B_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T22:28:17Z",
@@ -3357,7 +3370,7 @@
     "name": "Aman",
     "handle": "onlyoneaman",
     "verified": true,
-    "followers": 310,
+    "followers": 309,
     "profile_image": "https://pbs.twimg.com/profile_images/2063004028813074432/T-OcWYqA_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T22:36:45Z",
@@ -3840,7 +3853,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 4,
     "found": 0
    }
@@ -3853,7 +3866,7 @@
     "handle": "TenzyXzy",
     "verified": false,
     "followers": 71,
-    "profile_image": "https://pbs.twimg.com/profile_images/2092169217550557184/6HKtxwnS_400x400.jpg"
+    "profile_image": "https://pbs.twimg.com/profile_images/2127447639704911872/9AKUaFPM_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T23:08:46Z",
    "created_at_ist": "2026-09-11 04:38 IST",
@@ -3930,7 +3943,7 @@
     "name": "Tribhuvan Bisen",
     "handle": "tribhu1bisen",
     "verified": true,
-    "followers": 1234,
+    "followers": 1235,
     "profile_image": "https://pbs.twimg.com/profile_images/2120899490005893120/pftrJaYj_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T23:15:05Z",
@@ -4091,7 +4104,7 @@
     "name": "abhinav (e/acc)",
     "handle": "AbhinavXJ",
     "verified": true,
-    "followers": 16674,
+    "followers": 16879,
     "profile_image": "https://pbs.twimg.com/profile_images/1998929325962457088/W98D3IpW_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T23:23:16Z",
@@ -4103,7 +4116,7 @@
    "text_raw": "They chose Bhopal omfg lmaoo\nblr peeps will not be able to digest this",
    "lang": "en",
    "metrics": {
-    "likes": 1366,
+    "likes": 1367,
     "reposts": 19,
     "replies": 49,
     "quotes": 8,
@@ -4133,7 +4146,7 @@
     "name": "Vineeth",
     "handle": "vineeth_agi",
     "verified": true,
-    "followers": 4060,
+    "followers": 4080,
     "profile_image": "https://pbs.twimg.com/profile_images/2109666740741509120/Sk9ZmxO-_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T23:27:20Z",
@@ -4411,7 +4424,7 @@
     "name": "高橋泰城（たかはしたいき）",
     "handle": "tweet_taiki",
     "verified": false,
-    "followers": 10021,
+    "followers": 10013,
     "profile_image": "https://pbs.twimg.com/profile_images/1714162051323691008/KV5wLGae_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T23:45:11Z",
@@ -4942,7 +4955,7 @@
    "found_under": "2098145206650692009",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -5031,7 +5044,7 @@
     "name": "SETI Park",
     "handle": "seti_park",
     "verified": true,
-    "followers": 20865,
+    "followers": 20867,
     "profile_image": "https://pbs.twimg.com/profile_images/1995779157624766464/YivWTqFm_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T01:10:38Z",
@@ -5229,7 +5242,7 @@
     "name": "Aaditya Aanand",
     "handle": "biased_human",
     "verified": true,
-    "followers": 3067,
+    "followers": 3072,
     "profile_image": "https://pbs.twimg.com/profile_images/2039736964119957504/zOG-svEN_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T01:25:20Z",
@@ -5441,7 +5454,7 @@
     "name": "Anis Ahmed Chohan",
     "handle": "anicho",
     "verified": true,
-    "followers": 280,
+    "followers": 282,
     "profile_image": "https://pbs.twimg.com/profile_images/2112887377865981952/S2VrFLFf_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T01:46:43Z",
@@ -5644,7 +5657,7 @@
     "name": "Shobhit Bakliwal",
     "handle": "shobhitic",
     "verified": false,
-    "followers": 14635,
+    "followers": 14643,
     "profile_image": "https://pbs.twimg.com/profile_images/1813556749120536576/XAJfBg8E_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T01:57:19Z",
@@ -5679,7 +5692,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 4,
     "found": 0
    }
@@ -5691,7 +5704,7 @@
     "name": "nanya",
     "handle": "nanyanotes",
     "verified": false,
-    "followers": 865,
+    "followers": 868,
     "profile_image": "https://pbs.twimg.com/profile_images/2089700333786378240/fGIi2_uf_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T02:00:51Z",
@@ -5721,7 +5734,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -5894,7 +5907,7 @@
     "replies": 7,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 1882
+    "views": 1884
    },
    "urls": [],
    "hashtags": [],
@@ -5906,7 +5919,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -6037,7 +6050,7 @@
     "name": "深漂川仔蛋蛋后",
     "handle": "sirHe12",
     "verified": true,
-    "followers": 3835,
+    "followers": 3831,
     "profile_image": "https://pbs.twimg.com/profile_images/2089289918698901504/1Go6snuo_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T02:39:05Z",
@@ -6251,7 +6264,7 @@
     "name": "Vidit Ostwal",
     "handle": "ViditOstwal",
     "verified": true,
-    "followers": 641,
+    "followers": 642,
     "profile_image": "https://pbs.twimg.com/profile_images/2056732178583822336/3DmFN5-x_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T02:53:44Z",
@@ -6263,12 +6276,12 @@
    "text_raw": "Time to go and settle down in Bhopal\n\nNot sure who made the call to host in Bhopal over Bengaluru",
    "lang": "en",
    "metrics": {
-    "likes": 65,
+    "likes": 66,
     "reposts": 0,
     "replies": 12,
     "quotes": 0,
     "bookmarks": 2,
-    "views": 6616
+    "views": 6617
    },
    "urls": [],
    "hashtags": [],
@@ -6832,7 +6845,7 @@
     "name": "r/69",
     "handle": "r69shabh",
     "verified": true,
-    "followers": 805,
+    "followers": 797,
     "profile_image": "https://pbs.twimg.com/profile_images/2101149442011504640/TbGoAARz_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T03:19:30Z",
@@ -6905,7 +6918,7 @@
     "name": "PVDIUM",
     "handle": "PVDIUM",
     "verified": true,
-    "followers": 809,
+    "followers": 808,
     "profile_image": "https://pbs.twimg.com/profile_images/1923765248483360768/ovW5n9Dg_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T03:23:49Z",
@@ -6992,7 +7005,7 @@
     "name": "Indra",
     "handle": "IndraVahan",
     "verified": true,
-    "followers": 18587,
+    "followers": 18588,
     "profile_image": "https://pbs.twimg.com/profile_images/1877984704357638145/rYvB-c5s_400x400.png"
    },
    "created_at_utc": "2026-09-11T03:27:15Z",
@@ -7122,7 +7135,7 @@
     "name": "Oxygen 💨",
     "handle": "WhateverVishal",
     "verified": true,
-    "followers": 17164,
+    "followers": 17196,
     "profile_image": "https://pbs.twimg.com/profile_images/2106384695252623360/t7X5q9Xr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T03:34:39Z",
@@ -7540,7 +7553,7 @@
     "name": "Zaeon Gao",
     "handle": "ZetsubosenseiG",
     "verified": true,
-    "followers": 740,
+    "followers": 741,
     "profile_image": "https://pbs.twimg.com/profile_images/1874497335893377024/KHsF8Xa-_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T03:59:22Z",
@@ -7832,7 +7845,7 @@
     "name": "Uttkarsh Singh",
     "handle": "Uttupaaji",
     "verified": true,
-    "followers": 25111,
+    "followers": 25108,
     "profile_image": "https://pbs.twimg.com/profile_images/1813666151026794497/0YElysjF_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:05:47Z",
@@ -7920,7 +7933,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:06:57Z",
@@ -7952,7 +7965,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -7964,7 +7977,7 @@
     "name": "Ajay",
     "handle": "ajayk_twt",
     "verified": true,
-    "followers": 513,
+    "followers": 514,
     "profile_image": "https://pbs.twimg.com/profile_images/1834304955731316736/BNWKWa5B_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:07:04Z",
@@ -8037,7 +8050,7 @@
     "name": "Adarsh",
     "handle": "adarshdevs",
     "verified": true,
-    "followers": 901,
+    "followers": 898,
     "profile_image": "https://pbs.twimg.com/profile_images/2127230938115665920/0KrUNN4w_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:11:49Z",
@@ -8074,7 +8087,7 @@
     "name": "Dhaniyalu",
     "handle": "dhaniyaluu",
     "verified": true,
-    "followers": 1351,
+    "followers": 1352,
     "profile_image": "https://pbs.twimg.com/profile_images/2127116571650994176/fxq_3zuo_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:13:01Z",
@@ -8194,7 +8207,7 @@
     "name": "Ayush Agrawal",
     "handle": "iMicrocap",
     "verified": true,
-    "followers": 30921,
+    "followers": 30923,
     "profile_image": "https://pbs.twimg.com/profile_images/2096106550708625408/yHMPzvfk_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:16:05Z",
@@ -8319,7 +8332,7 @@
     "name": "로그 Logue",
     "handle": "AlexZio00",
     "verified": true,
-    "followers": 12059,
+    "followers": 12060,
     "profile_image": "https://pbs.twimg.com/profile_images/2041438062471979008/Z95yInax_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:24:43Z",
@@ -8355,7 +8368,7 @@
     "name": "Gojo",
     "handle": "satoruxgojo7",
     "verified": true,
-    "followers": 1615,
+    "followers": 1616,
     "profile_image": "https://pbs.twimg.com/profile_images/2119350359072391169/GwQXk7YZ_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:26:31Z",
@@ -8384,7 +8397,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 4,
     "found": 0
    }
@@ -8522,7 +8535,7 @@
    "found_under": "2098145206650692009",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 8,
     "found": 0
    }
@@ -8534,7 +8547,7 @@
     "name": "void.",
     "handle": "voidyaps",
     "verified": true,
-    "followers": 73865,
+    "followers": 73866,
     "profile_image": "https://pbs.twimg.com/profile_images/2104971704221171712/nGniggDe_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:31:04Z",
@@ -8546,7 +8559,7 @@
    "text_raw": "bhopal is the only indian city in the list,\n\nblr tech bros right now: https://t.co/9noqDGgAiN",
    "lang": "en",
    "metrics": {
-    "likes": 3537,
+    "likes": 3539,
     "reposts": 110,
     "replies": 70,
     "quotes": 17,
@@ -8571,7 +8584,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 70,
     "found": 0
    }
@@ -8583,7 +8596,7 @@
     "name": "Yetkin BELAZEN",
     "handle": "YetkinBelasan",
     "verified": false,
-    "followers": 192,
+    "followers": 191,
     "profile_image": "https://pbs.twimg.com/profile_images/2104245012737265664/LedKFt4b_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:32:44Z",
@@ -8668,7 +8681,7 @@
     "name": "Kavin Thakur",
     "handle": "kavin_thakur",
     "verified": true,
-    "followers": 114,
+    "followers": 115,
     "profile_image": "https://pbs.twimg.com/profile_images/2126637481651224576/MHB89TSY_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:37:26Z",
@@ -8751,7 +8764,7 @@
     "name": "Saksham",
     "handle": "Saxam_",
     "verified": true,
-    "followers": 1055,
+    "followers": 1075,
     "profile_image": "https://pbs.twimg.com/profile_images/2090850036171358208/JDiw5tUp_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:37:58Z",
@@ -8840,7 +8853,7 @@
     "name": "Aj",
     "handle": "AIFuturenama",
     "verified": true,
-    "followers": 41227,
+    "followers": 41223,
     "profile_image": "https://pbs.twimg.com/profile_images/2073054922015436800/dHQtnW7q_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:42:09Z",
@@ -9009,7 +9022,7 @@
     "name": "Rithvik",
     "handle": "BngRithvik",
     "verified": true,
-    "followers": 2220,
+    "followers": 2218,
     "profile_image": "https://pbs.twimg.com/profile_images/2054120456089980928/UIauKDpc_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:48:02Z",
@@ -9147,7 +9160,7 @@
     "name": "Tanu singh",
     "handle": "enoughtanu",
     "verified": true,
-    "followers": 1662,
+    "followers": 1661,
     "profile_image": "https://pbs.twimg.com/profile_images/2122434721447870464/DN5s5672_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:52:58Z",
@@ -9261,7 +9274,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:56:36Z",
@@ -9382,7 +9395,7 @@
     "name": "nanya",
     "handle": "nanyanotes",
     "verified": false,
-    "followers": 865,
+    "followers": 868,
     "profile_image": "https://pbs.twimg.com/profile_images/2089700333786378240/fGIi2_uf_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:00:31Z",
@@ -9428,7 +9441,7 @@
     "name": "Satyam",
     "handle": "sattyyouneed",
     "verified": true,
-    "followers": 6466,
+    "followers": 6469,
     "profile_image": "https://pbs.twimg.com/profile_images/1979217915208507392/t91bjPTI_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:00:46Z",
@@ -9680,7 +9693,7 @@
     "name": "Tanay🔳",
     "handle": "TanayVasishtha",
     "verified": true,
-    "followers": 3749,
+    "followers": 3751,
     "profile_image": "https://pbs.twimg.com/profile_images/1933901529888780288/PixFobd4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:03:21Z",
@@ -10320,7 +10333,7 @@
     "name": "Kritika Kabra",
     "handle": "Kritika_Kabra",
     "verified": true,
-    "followers": 2930,
+    "followers": 2931,
     "profile_image": "https://pbs.twimg.com/profile_images/2087943017353318404/hZqpYBeo_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:18:26Z",
@@ -10452,7 +10465,7 @@
     "name": "Rajat",
     "handle": "rajatsandeepsen",
     "verified": false,
-    "followers": 1697,
+    "followers": 1695,
     "profile_image": "https://pbs.twimg.com/profile_images/1994312429157928961/vKCxw-08_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:21:18Z",
@@ -10583,7 +10596,7 @@
     "name": "Gaurav Swaroop",
     "handle": "swaroop_g1",
     "verified": true,
-    "followers": 818,
+    "followers": 817,
     "profile_image": "https://pbs.twimg.com/profile_images/1201620722604490756/eEn4XYYy_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:26:17Z",
@@ -10661,7 +10674,7 @@
     "name": "dhruv",
     "handle": "dhruvmakes",
     "verified": true,
-    "followers": 5569,
+    "followers": 5570,
     "profile_image": "https://pbs.twimg.com/profile_images/1927725778659311616/ZtJPBJdz_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:30:03Z",
@@ -10690,7 +10703,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 4,
     "found": 0
    }
@@ -11130,7 +11143,7 @@
     "name": "श्रेया 🇮🇳",
     "handle": "HCL250202",
     "verified": false,
-    "followers": 990,
+    "followers": 987,
     "profile_image": "https://pbs.twimg.com/profile_images/2119003026065416192/Q5bGLOEz_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:42:03Z",
@@ -11172,7 +11185,7 @@
     "name": "ShaatirBanda (Blackpilled Arc)",
     "handle": "ShaatirBanda",
     "verified": false,
-    "followers": 4600,
+    "followers": 4599,
     "profile_image": "https://pbs.twimg.com/profile_images/1879888285452980224/1yhFDSM6_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:43:05Z",
@@ -11876,7 +11889,7 @@
     "name": "Pragmatic Dev",
     "handle": "_pragmatic_dev",
     "verified": true,
-    "followers": 2757,
+    "followers": 2756,
     "profile_image": "https://pbs.twimg.com/profile_images/2105549330111512576/u4GNUm9Y_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:54:32Z",
@@ -11913,7 +11926,7 @@
     "name": "Abhishek Pratap Singh",
     "handle": "0xabhi7",
     "verified": false,
-    "followers": 234,
+    "followers": 232,
     "profile_image": "https://pbs.twimg.com/profile_images/2100992130722533377/T4FdMSbZ_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:55:01Z",
@@ -11961,7 +11974,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 4,
     "found": 0
    }
@@ -12093,7 +12106,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 6,
     "found": 0
    }
@@ -12892,7 +12905,7 @@
     "name": "Vexxter",
     "handle": "Vexxter4sure",
     "verified": false,
-    "followers": 3092,
+    "followers": 3090,
     "profile_image": "https://pbs.twimg.com/profile_images/2067280705420406784/VcEkUDnC_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:03:54Z",
@@ -12904,7 +12917,7 @@
    "text_raw": "This is probably  the most relevant Madhya Pradesh is going to be in its existence",
    "lang": "en",
    "metrics": {
-    "likes": 32,
+    "likes": 31,
     "reposts": 1,
     "replies": 4,
     "quotes": 0,
@@ -12922,7 +12935,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 4,
     "found": 0
    }
@@ -13185,7 +13198,7 @@
     "name": "oxkevin",
     "handle": "oxkev_in",
     "verified": false,
-    "followers": 1009,
+    "followers": 1010,
     "profile_image": "https://pbs.twimg.com/profile_images/2110699001892986880/y2jDXMF8_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:08:08Z",
@@ -13720,7 +13733,7 @@
     "name": "void.",
     "handle": "voidyaps",
     "verified": true,
-    "followers": 73865,
+    "followers": 73866,
     "profile_image": "https://pbs.twimg.com/profile_images/2104971704221171712/nGniggDe_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:12:23Z",
@@ -13940,7 +13953,7 @@
     "name": "void.",
     "handle": "voidyaps",
     "verified": true,
-    "followers": 73865,
+    "followers": 73866,
     "profile_image": "https://pbs.twimg.com/profile_images/2104971704221171712/nGniggDe_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:13:20Z",
@@ -14147,7 +14160,7 @@
     "name": "K",
     "handle": "K1xverse",
     "verified": true,
-    "followers": 1552,
+    "followers": 1547,
     "profile_image": "https://pbs.twimg.com/profile_images/2113675106140753920/0BODqdhg_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:14:19Z",
@@ -14488,7 +14501,7 @@
     "name": "jd",
     "handle": "jdchawla29",
     "verified": true,
-    "followers": 1237,
+    "followers": 1235,
     "profile_image": "https://pbs.twimg.com/profile_images/1874416506525675520/I4ITtTpB_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:19:44Z",
@@ -14929,7 +14942,7 @@
     "name": "Zid",
     "handle": "_zidkim",
     "verified": true,
-    "followers": 525,
+    "followers": 526,
     "profile_image": "https://pbs.twimg.com/profile_images/2083451081867292672/ZFll1HqA_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:25:04Z",
@@ -15322,7 +15335,7 @@
     "name": "Om",
     "handle": "piunknown043",
     "verified": true,
-    "followers": 838,
+    "followers": 836,
     "profile_image": "https://pbs.twimg.com/profile_images/1937806759235592192/GnO77Tkz_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:28:37Z",
@@ -15482,7 +15495,7 @@
     "name": "Ayush Agrawal",
     "handle": "iMicrocap",
     "verified": true,
-    "followers": 30921,
+    "followers": 30923,
     "profile_image": "https://pbs.twimg.com/profile_images/2096106550708625408/yHMPzvfk_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:35:10Z",
@@ -15704,7 +15717,7 @@
     "name": "Pratyaksh Patel",
     "handle": "baldwin_IVth",
     "verified": true,
-    "followers": 2221,
+    "followers": 2219,
     "profile_image": "https://pbs.twimg.com/profile_images/2118966551013711872/7DSvbhgq_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:38:41Z",
@@ -16043,7 +16056,7 @@
     "name": "Ayush Soni",
     "handle": "ayysoni",
     "verified": true,
-    "followers": 4280,
+    "followers": 4287,
     "profile_image": "https://pbs.twimg.com/profile_images/1893687111603081216/SfYqXaEY_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:41:59Z",
@@ -16060,7 +16073,7 @@
     "replies": 1,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 783
+    "views": 789
    },
    "urls": [],
    "hashtags": [],
@@ -16308,7 +16321,7 @@
     "name": "Divyansh Kulshreshtha",
     "handle": "divyanshkul",
     "verified": true,
-    "followers": 482,
+    "followers": 483,
     "profile_image": "https://pbs.twimg.com/profile_images/1878851042777145346/g6jsk3g4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:47:06Z",
@@ -16349,7 +16362,7 @@
     "name": "PK 🐢 👩🏻‍💻",
     "handle": "PKodmad",
     "verified": true,
-    "followers": 12012,
+    "followers": 12013,
     "profile_image": "https://pbs.twimg.com/profile_images/2077242127541743616/AJIqqL-q_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:48:14Z",
@@ -16507,7 +16520,7 @@
     "name": "Gojo",
     "handle": "satoruxgojo7",
     "verified": true,
-    "followers": 1615,
+    "followers": 1616,
     "profile_image": "https://pbs.twimg.com/profile_images/2119350359072391169/GwQXk7YZ_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:52:05Z",
@@ -16706,7 +16719,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -16984,7 +16997,7 @@
     "name": "xavier",
     "handle": "xavi3r",
     "verified": true,
-    "followers": 508,
+    "followers": 507,
     "profile_image": "https://pbs.twimg.com/profile_images/2089284183126585344/XxgG2Y2Q_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:56:21Z",
@@ -17279,7 +17292,7 @@
     "name": "xavier",
     "handle": "xavi3r",
     "verified": true,
-    "followers": 508,
+    "followers": 507,
     "profile_image": "https://pbs.twimg.com/profile_images/2089284183126585344/XxgG2Y2Q_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:58:30Z",
@@ -17323,7 +17336,7 @@
     "name": "Shubham Ranga",
     "handle": "ShubhamRanga_",
     "verified": true,
-    "followers": 389,
+    "followers": 388,
     "profile_image": "https://pbs.twimg.com/profile_images/2092294999941812224/-q8jjoBV_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T06:59:18Z",
@@ -17574,7 +17587,7 @@
     "name": "Jaadu🩵",
     "handle": "ShubhhSoni",
     "verified": true,
-    "followers": 2076,
+    "followers": 2068,
     "profile_image": "https://pbs.twimg.com/profile_images/2124933600948953089/CByVvyvT_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:03:31Z",
@@ -17611,7 +17624,7 @@
     "name": "Tribhuvan Bisen",
     "handle": "tribhu1bisen",
     "verified": true,
-    "followers": 1234,
+    "followers": 1235,
     "profile_image": "https://pbs.twimg.com/profile_images/2120899490005893120/pftrJaYj_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:03:34Z",
@@ -17648,7 +17661,7 @@
     "name": "Madhurya Mishra",
     "handle": "with_maddy_",
     "verified": false,
-    "followers": 661,
+    "followers": 659,
     "profile_image": "https://pbs.twimg.com/profile_images/2092176321078308865/rSNwAALf_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:03:44Z",
@@ -17685,7 +17698,7 @@
     "name": "Vyom",
     "handle": "HelloVyom",
     "verified": true,
-    "followers": 12694,
+    "followers": 12695,
     "profile_image": "https://pbs.twimg.com/profile_images/2117725560474615808/rW_9JQGA_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:03:52Z",
@@ -17697,7 +17710,7 @@
    "text_raw": "Lol, they know Bangalore has a bunch of pretentious people who are too busy organizing the so-called “cool” tech parties, filled with people who have zero knowledge of tech and are absolute larpers (I’m the biggest one, though).\n\nSo they skipped Bengaluru and went for Bhopal",
    "lang": "en",
    "metrics": {
-    "likes": 127,
+    "likes": 128,
     "reposts": 2,
     "replies": 25,
     "quotes": 2,
@@ -17930,7 +17943,7 @@
     "name": "abhinav (e/acc)",
     "handle": "AbhinavXJ",
     "verified": true,
-    "followers": 16674,
+    "followers": 16879,
     "profile_image": "https://pbs.twimg.com/profile_images/1998929325962457088/W98D3IpW_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:08:30Z",
@@ -17945,7 +17958,7 @@
    "text_raw": "@HelloVyom bro is one of those pretentious people himself btw🤣🤣🤣",
    "lang": "en",
    "metrics": {
-    "likes": 9,
+    "likes": 10,
     "reposts": 0,
     "replies": 2,
     "quotes": 0,
@@ -18937,7 +18950,7 @@
     "name": "John",
     "handle": "JohnJoseph11271",
     "verified": true,
-    "followers": 3555,
+    "followers": 3551,
     "profile_image": "https://pbs.twimg.com/profile_images/2116130916531617792/_Z5Reqmr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:16:34Z",
@@ -19105,7 +19118,7 @@
     "name": "Arnav Srivastava",
     "handle": "MUTD_Arnav",
     "verified": false,
-    "followers": 568,
+    "followers": 571,
     "profile_image": "https://pbs.twimg.com/profile_images/1670638564592455681/ZzTTvzW7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:19:35Z",
@@ -19149,7 +19162,7 @@
     "name": "simran sachdeva",
     "handle": "simranrambles",
     "verified": true,
-    "followers": 22995,
+    "followers": 23008,
     "profile_image": "https://pbs.twimg.com/profile_images/2082459908461768704/sVEtBBtg_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:19:46Z",
@@ -19166,7 +19179,7 @@
     "replies": 25,
     "quotes": 1,
     "bookmarks": 19,
-    "views": 26237
+    "views": 26238
    },
    "urls": [],
    "hashtags": [],
@@ -19706,7 +19719,7 @@
     "name": "Tanmay",
     "handle": "imnottanmay",
     "verified": true,
-    "followers": 1704,
+    "followers": 1705,
     "profile_image": "https://pbs.twimg.com/profile_images/1950906009373069313/Sn2zjjtu_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:28:26Z",
@@ -19748,7 +19761,7 @@
     "name": "Saksham",
     "handle": "Saxam_",
     "verified": true,
-    "followers": 1055,
+    "followers": 1075,
     "profile_image": "https://pbs.twimg.com/profile_images/2090850036171358208/JDiw5tUp_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:28:39Z",
@@ -20282,7 +20295,7 @@
     "name": "Polash Khan",
     "handle": "polash_ai",
     "verified": true,
-    "followers": 13776,
+    "followers": 13780,
     "profile_image": "https://pbs.twimg.com/profile_images/2076415612491018240/xxWExbAA_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:32:57Z",
@@ -20323,7 +20336,7 @@
     "name": "Ayush Codes",
     "handle": "PariharCodes",
     "verified": true,
-    "followers": 2391,
+    "followers": 2390,
     "profile_image": "https://pbs.twimg.com/profile_images/1773028854073823233/KcRJAtvB_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:33:43Z",
@@ -20746,7 +20759,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:37:03Z",
@@ -21302,7 +21315,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:42:24Z",
@@ -21319,7 +21332,7 @@
     "replies": 27,
     "quotes": 6,
     "bookmarks": 7,
-    "views": 6607
+    "views": 6611
    },
    "urls": [],
    "hashtags": [],
@@ -21586,7 +21599,7 @@
     "name": "Deconstruct",
     "handle": "spydenator",
     "verified": true,
-    "followers": 15279,
+    "followers": 15273,
     "profile_image": "https://pbs.twimg.com/profile_images/1705496128165429249/3JMUeU_C_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:44:54Z",
@@ -21749,7 +21762,7 @@
     "name": "Esnupi",
     "handle": "sastaanakin",
     "verified": false,
-    "followers": 3176,
+    "followers": 3173,
     "profile_image": "https://pbs.twimg.com/profile_images/2104521588473573376/hAcWYP1E_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:46:56Z",
@@ -21828,7 +21841,7 @@
     "name": "cornball.dev 🐳",
     "handle": "dixiidev",
     "verified": false,
-    "followers": 395,
+    "followers": 393,
     "profile_image": "https://pbs.twimg.com/profile_images/2080571070403485696/HzhJiRjR_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:50:38Z",
@@ -22109,7 +22122,7 @@
     "name": "Shubham",
     "handle": "aShubhamz",
     "verified": true,
-    "followers": 14281,
+    "followers": 14282,
     "profile_image": "https://pbs.twimg.com/profile_images/2089253294330011648/hakIvzRT_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:53:36Z",
@@ -22393,7 +22406,7 @@
     "name": "Abhi",
     "handle": "abhitwttt",
     "verified": true,
-    "followers": 585,
+    "followers": 584,
     "profile_image": "https://pbs.twimg.com/profile_images/1950503002458210305/w5HwOGa__400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:56:14Z",
@@ -22945,7 +22958,7 @@
     "name": "Noé Flandre",
     "handle": "NoeFlandre",
     "verified": true,
-    "followers": 265,
+    "followers": 267,
     "profile_image": "https://pbs.twimg.com/profile_images/2051148034306633728/-bOF5zHN_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:05:59Z",
@@ -23075,7 +23088,7 @@
     "name": "Urvashi Gormat",
     "handle": "takeiteasyUrvy",
     "verified": true,
-    "followers": 20350,
+    "followers": 20351,
     "profile_image": "https://pbs.twimg.com/profile_images/2051750571846336512/mokM2tED_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:08:33Z",
@@ -23185,7 +23198,7 @@
     "name": "Anishi",
     "handle": "Otodidakt_20",
     "verified": true,
-    "followers": 2992,
+    "followers": 2993,
     "profile_image": "https://pbs.twimg.com/profile_images/2016951609033732096/Ro-EKAfc_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:09:52Z",
@@ -23215,7 +23228,7 @@
    "first_seen_utc": "2026-09-11T08:52:15Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -23788,7 +23801,7 @@
     "name": "Tejas",
     "handle": "TejasThange3",
     "verified": false,
-    "followers": 438,
+    "followers": 440,
     "profile_image": "https://pbs.twimg.com/profile_images/2087170172260130817/7qE-WRos_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:16:26Z",
@@ -23846,7 +23859,7 @@
     "replies": 1,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 56
+    "views": 57
    },
    "urls": [],
    "hashtags": [],
@@ -24567,7 +24580,7 @@
     "name": "Akshen",
     "handle": "akshen121",
     "verified": false,
-    "followers": 2891,
+    "followers": 2892,
     "profile_image": "https://pbs.twimg.com/profile_images/2064417218046398464/RV2d5P2f_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:20:46Z",
@@ -25329,7 +25342,7 @@
     "name": "Shubhu",
     "handle": "positronx_",
     "verified": true,
-    "followers": 1898,
+    "followers": 1899,
     "profile_image": "https://pbs.twimg.com/profile_images/1973450523237031939/pS5ChEIW_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:31:11Z",
@@ -25544,7 +25557,7 @@
     "name": "Kaif",
     "handle": "kaif9998",
     "verified": true,
-    "followers": 8349,
+    "followers": 8351,
     "profile_image": "https://pbs.twimg.com/profile_images/2012834364862705664/hWdVyUJE_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:33:46Z",
@@ -26038,7 +26051,7 @@
     "name": "Builder Base",
     "handle": "theBuilder_base",
     "verified": true,
-    "followers": 654,
+    "followers": 653,
     "profile_image": "https://pbs.twimg.com/profile_images/1936048226517340160/tL-lZL4w_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:37:34Z",
@@ -26129,7 +26142,7 @@
     "name": "Divyansh Thakur",
     "handle": "divyans86979806",
     "verified": false,
-    "followers": 479,
+    "followers": 478,
     "profile_image": "https://pbs.twimg.com/profile_images/2117625761133928448/qpf50uTW_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:37:49Z",
@@ -26204,7 +26217,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:38:17Z",
@@ -26236,7 +26249,7 @@
    "first_seen_utc": "2026-09-11T08:52:15Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 9,
     "found": 0
    }
@@ -26374,7 +26387,7 @@
     "name": "A",
     "handle": "xxaxxdxxm",
     "verified": false,
-    "followers": 98,
+    "followers": 97,
     "profile_image": "https://pbs.twimg.com/profile_images/2080698703158054913/U8kfun9S_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:40:34Z",
@@ -26930,7 +26943,7 @@
     "name": "Shashwat Shukla",
     "handle": "0xshukla",
     "verified": true,
-    "followers": 371,
+    "followers": 375,
     "profile_image": "https://pbs.twimg.com/profile_images/1876339703571529728/cZyqPHt8_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:47:18Z",
@@ -26947,7 +26960,7 @@
     "replies": 2,
     "quotes": 0,
     "bookmarks": 1,
-    "views": 356
+    "views": 357
    },
    "urls": [],
    "hashtags": [],
@@ -27017,7 +27030,7 @@
     "name": "Noé Flandre",
     "handle": "NoeFlandre",
     "verified": true,
-    "followers": 265,
+    "followers": 267,
     "profile_image": "https://pbs.twimg.com/profile_images/2051148034306633728/-bOF5zHN_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:49:38Z",
@@ -27152,7 +27165,7 @@
     "name": "Dora",
     "handle": "doraa_101",
     "verified": false,
-    "followers": 1595,
+    "followers": 1597,
     "profile_image": "https://pbs.twimg.com/profile_images/2123251823465439232/MuDZMbtw_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:50:56Z",
@@ -27194,7 +27207,7 @@
     "name": "Omkar Satpute",
     "handle": "BuildwithOmkarr",
     "verified": true,
-    "followers": 1606,
+    "followers": 1608,
     "profile_image": "https://pbs.twimg.com/profile_images/2084547514364289024/6UZaXBuE_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:51:02Z",
@@ -28010,7 +28023,7 @@
     "name": "Aditya Kumar Saroj",
     "handle": "AdiKumarSaroj",
     "verified": true,
-    "followers": 4201,
+    "followers": 4215,
     "profile_image": "https://pbs.twimg.com/profile_images/2007438051136679939/FPlFcb-Y_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:59:57Z",
@@ -28363,7 +28376,7 @@
     "name": "Shashwat Shukla",
     "handle": "0xshukla",
     "verified": true,
-    "followers": 371,
+    "followers": 375,
     "profile_image": "https://pbs.twimg.com/profile_images/1876339703571529728/cZyqPHt8_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:04:13Z",
@@ -28380,7 +28393,7 @@
     "replies": 6,
     "quotes": 1,
     "bookmarks": 3,
-    "views": 1555
+    "views": 1575
    },
    "urls": [],
    "hashtags": [],
@@ -28402,7 +28415,7 @@
    "first_seen_utc": "2026-09-11T09:14:34Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 6,
     "found": 0
    }
@@ -28620,7 +28633,7 @@
     "name": "Abhinav Jain",
     "handle": "Abhi48441070",
     "verified": true,
-    "followers": 347,
+    "followers": 346,
     "profile_image": "https://pbs.twimg.com/profile_images/2097433296838021120/ASgpSfNl_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:06:47Z",
@@ -29015,7 +29028,7 @@
     "name": "Ashwini",
     "handle": "ash_politik",
     "verified": false,
-    "followers": 1400,
+    "followers": 1402,
     "profile_image": "https://pbs.twimg.com/profile_images/2127430048613588992/se8nlDqG_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:12:50Z",
@@ -29051,7 +29064,7 @@
     "name": "Diya Waryani",
     "handle": "diyawarchives",
     "verified": false,
-    "followers": 804,
+    "followers": 803,
     "profile_image": "https://pbs.twimg.com/profile_images/2122360542249750528/YyMiv1aJ_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:13:49Z",
@@ -29130,7 +29143,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:14:33Z",
@@ -29147,7 +29160,7 @@
     "replies": 5,
     "quotes": 3,
     "bookmarks": 6,
-    "views": 2746
+    "views": 2747
    },
    "urls": [],
    "hashtags": [],
@@ -29160,7 +29173,7 @@
    "first_seen_utc": "2026-09-11T09:21:14Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -29172,7 +29185,7 @@
     "name": "catman",
     "handle": "catmanyau",
     "verified": true,
-    "followers": 2546,
+    "followers": 2547,
     "profile_image": "https://pbs.twimg.com/profile_images/2052441127328837635/_OTGbd86_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:15:08Z",
@@ -30002,7 +30015,7 @@
     "name": "Mannu",
     "handle": "officiali_mannu",
     "verified": false,
-    "followers": 1065,
+    "followers": 1064,
     "profile_image": "https://pbs.twimg.com/profile_images/2013058204574322688/TODPDTPb_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:23:23Z",
@@ -30693,7 +30706,7 @@
     "name": "Tribhuvan Bisen",
     "handle": "tribhu1bisen",
     "verified": true,
-    "followers": 1234,
+    "followers": 1235,
     "profile_image": "https://pbs.twimg.com/profile_images/2120899490005893120/pftrJaYj_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:28:06Z",
@@ -30734,7 +30747,7 @@
     "name": "Full ML Alchemist",
     "handle": "unironictechbro",
     "verified": false,
-    "followers": 2988,
+    "followers": 2989,
     "profile_image": "https://pbs.twimg.com/profile_images/1582045447761592321/KzE23tCr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:28:20Z",
@@ -31467,7 +31480,7 @@
     "name": "Amaan",
     "handle": "amaan8429",
     "verified": true,
-    "followers": 10727,
+    "followers": 10729,
     "profile_image": "https://pbs.twimg.com/profile_images/2004476749791600640/t-Ah82dN_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:37:28Z",
@@ -31502,7 +31515,7 @@
    "first_seen_utc": "2026-09-11T10:25:11Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 6,
     "found": 0
    }
@@ -31828,7 +31841,7 @@
     "name": "Anay",
     "handle": "anaylyze",
     "verified": true,
-    "followers": 165,
+    "followers": 164,
     "profile_image": "https://pbs.twimg.com/profile_images/2096919931132780544/Ywfz-M1I_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:41:51Z",
@@ -32491,7 +32504,7 @@
     "name": "Pratyaksh Patel",
     "handle": "baldwin_IVth",
     "verified": true,
-    "followers": 2221,
+    "followers": 2219,
     "profile_image": "https://pbs.twimg.com/profile_images/2118966551013711872/7DSvbhgq_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:50:09Z",
@@ -32580,7 +32593,7 @@
     "name": "Divyansh Thakur",
     "handle": "divyans86979806",
     "verified": false,
-    "followers": 479,
+    "followers": 478,
     "profile_image": "https://pbs.twimg.com/profile_images/2117625761133928448/qpf50uTW_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:50:24Z",
@@ -32616,7 +32629,7 @@
     "name": "Vishal",
     "handle": "vishal_4743",
     "verified": true,
-    "followers": 424,
+    "followers": 430,
     "profile_image": "https://pbs.twimg.com/profile_images/2042050776001081346/lTUcIWtm_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:50:47Z",
@@ -32633,7 +32646,7 @@
     "replies": 7,
     "quotes": 2,
     "bookmarks": 1,
-    "views": 1286
+    "views": 1287
    },
    "urls": [
     "https://claude-bhopal-blog.netlify.app/fable-5-1-build-days-bhopal/"
@@ -32648,7 +32661,7 @@
    "first_seen_utc": "2026-09-11T10:25:11Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -33131,7 +33144,7 @@
     "name": "Nawazish Khan",
     "handle": "nawazish_khan1",
     "verified": true,
-    "followers": 415,
+    "followers": 414,
     "profile_image": "https://pbs.twimg.com/profile_images/2102103061737226241/mmA7SCIx_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:02:12Z",
@@ -33210,7 +33223,7 @@
     "name": "Ishant Juyal",
     "handle": "juyal_ishant",
     "verified": true,
-    "followers": 6030,
+    "followers": 6029,
     "profile_image": "https://pbs.twimg.com/profile_images/1676245610595319811/VjdebhJE_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:02:58Z",
@@ -33559,7 +33572,7 @@
     "name": "abhineet",
     "handle": "abhineet_baghel",
     "verified": true,
-    "followers": 800,
+    "followers": 799,
     "profile_image": "https://pbs.twimg.com/profile_images/1985334327803330560/lzgWpgZp_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:10:39Z",
@@ -33650,7 +33663,7 @@
     "handle": "sundaramtwts",
     "verified": false,
     "followers": 2789,
-    "profile_image": "https://pbs.twimg.com/profile_images/2126549014950957057/-yGKbWFb_400x400.jpg"
+    "profile_image": "https://pbs.twimg.com/profile_images/2127436217142984704/JzUMwYh6_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:11:13Z",
    "created_at_ist": "2026-09-11 15:41 IST",
@@ -33690,7 +33703,7 @@
     "name": "Aakash",
     "handle": "Aakash_jais03",
     "verified": true,
-    "followers": 323,
+    "followers": 322,
     "profile_image": "https://pbs.twimg.com/profile_images/2049432289881550848/rtXTn4EG_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:12:41Z",
@@ -33856,7 +33869,7 @@
     "name": "Pikachu",
     "handle": "Pikachuu619",
     "verified": false,
-    "followers": 1813,
+    "followers": 1814,
     "profile_image": "https://pbs.twimg.com/profile_images/2103711591707684864/VbICUEYp_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:16:33Z",
@@ -33940,7 +33953,7 @@
     "name": "Dr. Datta M.D. (Radiology) ✈️ Chicago @RSNA",
     "handle": "DrDatta_AIIMS",
     "verified": true,
-    "followers": 34715,
+    "followers": 34717,
     "profile_image": "https://pbs.twimg.com/profile_images/1997843893107539968/0idfWvcj_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:18:50Z",
@@ -34123,7 +34136,7 @@
     "name": "Saksham",
     "handle": "ksaksham39",
     "verified": false,
-    "followers": 1169,
+    "followers": 1168,
     "profile_image": "https://pbs.twimg.com/profile_images/2095997334857617409/LDymjdPF_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:21:20Z",
@@ -34170,7 +34183,7 @@
     "name": "Shashank | Sravas",
     "handle": "_prishank",
     "verified": false,
-    "followers": 70,
+    "followers": 71,
     "profile_image": "https://pbs.twimg.com/profile_images/2106623786657492992/s1a08XV0_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:21:31Z",
@@ -34610,7 +34623,7 @@
     "name": "Aditya",
     "handle": "adityadotdev",
     "verified": true,
-    "followers": 6819,
+    "followers": 6818,
     "profile_image": "https://pbs.twimg.com/profile_images/1997358608544317440/H1V2Y-Ok_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:30:22Z",
@@ -35730,7 +35743,7 @@
     "name": "Shubhangi Tiwari",
     "handle": "ShubhangiYaps",
     "verified": true,
-    "followers": 3825,
+    "followers": 3831,
     "profile_image": "https://pbs.twimg.com/profile_images/2045236989356834816/O2gB29j1_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:46:07Z",
@@ -35747,7 +35760,7 @@
     "replies": 17,
     "quotes": 1,
     "bookmarks": 14,
-    "views": 5668
+    "views": 5671
    },
    "urls": [],
    "hashtags": [],
@@ -36306,7 +36319,7 @@
     "name": "Pranav Mailarpawar",
     "handle": "pranvtwt",
     "verified": true,
-    "followers": 21215,
+    "followers": 21220,
     "profile_image": "https://pbs.twimg.com/profile_images/2060422352459214848/zd_aUtMu_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:48:48Z",
@@ -36741,7 +36754,7 @@
     "name": "SHIVANSHU TIWARI",
     "handle": "SHT4BHARAT",
     "verified": false,
-    "followers": 28,
+    "followers": 27,
     "profile_image": "https://pbs.twimg.com/profile_images/1691276739140624384/KoLY0tEG_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:51:25Z",
@@ -37614,7 +37627,7 @@
     "name": "ānucintana",
     "handle": "sadist_2003",
     "verified": false,
-    "followers": 3516,
+    "followers": 3519,
     "profile_image": "https://pbs.twimg.com/profile_images/1907084000247574528/1O6hBC1o_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:58:02Z",
@@ -37644,7 +37657,7 @@
    "first_seen_utc": "2026-09-11T11:05:56Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 6,
     "found": 0
    }
@@ -37868,7 +37881,7 @@
     "name": "Padam",
     "handle": "Padamn__",
     "verified": true,
-    "followers": 1334,
+    "followers": 1335,
     "profile_image": "https://pbs.twimg.com/profile_images/2028703082830540800/RJJgVu_z_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:01:22Z",
@@ -37898,7 +37911,7 @@
    "first_seen_utc": "2026-09-11T11:05:56Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -38152,7 +38165,7 @@
     "name": "Divyansh Kulshreshtha",
     "handle": "divyanshkul",
     "verified": true,
-    "followers": 482,
+    "followers": 483,
     "profile_image": "https://pbs.twimg.com/profile_images/1878851042777145346/g6jsk3g4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:05:12Z",
@@ -38992,7 +39005,7 @@
     "name": "Demolisher",
     "handle": "ImDemolisher",
     "verified": true,
-    "followers": 119,
+    "followers": 118,
     "profile_image": "https://pbs.twimg.com/profile_images/2095031957872930816/Kj726YoV_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:16:10Z",
@@ -39009,7 +39022,7 @@
     "replies": 4,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 653
+    "views": 654
    },
    "urls": [],
    "hashtags": [],
@@ -39870,7 +39883,7 @@
     "name": "NR",
     "handle": "ChennaiNr",
     "verified": false,
-    "followers": 582,
+    "followers": 584,
     "profile_image": "https://pbs.twimg.com/profile_images/1388702890458456074/H3eopQAW_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:29:04Z",
@@ -40117,7 +40130,7 @@
     "name": "Harsh.",
     "handle": "freshlimesofa",
     "verified": true,
-    "followers": 1698,
+    "followers": 1699,
     "profile_image": "https://pbs.twimg.com/profile_images/2076199450717138944/5zXAJHoZ_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:30:32Z",
@@ -40159,7 +40172,7 @@
     "name": "Devendra Rathore 🇮🇳",
     "handle": "iamofficialdev",
     "verified": true,
-    "followers": 2516,
+    "followers": 2508,
     "profile_image": "https://pbs.twimg.com/profile_images/2108234478271545345/XIPBUFuP_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:30:35Z",
@@ -40226,7 +40239,7 @@
     "replies": 0,
     "quotes": 1,
     "bookmarks": 0,
-    "views": 188
+    "views": 190
    },
    "urls": [],
    "hashtags": [],
@@ -40490,7 +40503,7 @@
     "name": "Aviraj",
     "handle": "avirajkhare00",
     "verified": false,
-    "followers": 1236,
+    "followers": 1237,
     "profile_image": "https://pbs.twimg.com/profile_images/2098646914950647809/HV8yRvH6_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:36:02Z",
@@ -40766,7 +40779,7 @@
     "name": "R2",
     "handle": "r2minusd2",
     "verified": false,
-    "followers": 980,
+    "followers": 979,
     "profile_image": "https://pbs.twimg.com/profile_images/1825220338747154432/Tpa2JiFX_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:39:44Z",
@@ -41225,7 +41238,7 @@
     "name": "Devendra Rathore 🇮🇳",
     "handle": "iamofficialdev",
     "verified": true,
-    "followers": 2516,
+    "followers": 2508,
     "profile_image": "https://pbs.twimg.com/profile_images/2108234478271545345/XIPBUFuP_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:47:41Z",
@@ -41746,7 +41759,7 @@
     "name": "Harsh",
     "handle": "huntheharsh",
     "verified": false,
-    "followers": 2315,
+    "followers": 2313,
     "profile_image": "https://pbs.twimg.com/profile_images/2102014637785194496/X0vUfX7B_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:53:12Z",
@@ -41860,7 +41873,7 @@
    "found_under": "2098439929538007426",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -42389,7 +42402,7 @@
     "name": "techno sapien",
     "handle": "techn0_sap1en",
     "verified": false,
-    "followers": 1112,
+    "followers": 1114,
     "profile_image": "https://pbs.twimg.com/profile_images/2052990459648282624/9H5LktED_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:03:29Z",
@@ -42603,7 +42616,7 @@
     "name": "Vedanth",
     "handle": "vedanthk_",
     "verified": true,
-    "followers": 1230,
+    "followers": 1227,
     "profile_image": "https://pbs.twimg.com/profile_images/2126918961019396096/HVbkeXLT_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:08:32Z",
@@ -42737,7 +42750,7 @@
     "name": "Vishal Singh",
     "handle": "vishalsingh2972",
     "verified": true,
-    "followers": 15572,
+    "followers": 15577,
     "profile_image": "https://pbs.twimg.com/profile_images/1647082070542528512/cw4eyk7v_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:12:11Z",
@@ -42783,7 +42796,7 @@
     "name": "Sujay.",
     "handle": "Sujay__Raj",
     "verified": true,
-    "followers": 6048,
+    "followers": 6047,
     "profile_image": "https://pbs.twimg.com/profile_images/2101053805504974848/OhVNpeC8_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:12:18Z",
@@ -42955,7 +42968,7 @@
     "name": "Tribhuvan Bisen",
     "handle": "tribhu1bisen",
     "verified": true,
-    "followers": 1234,
+    "followers": 1235,
     "profile_image": "https://pbs.twimg.com/profile_images/2120899490005893120/pftrJaYj_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:14:44Z",
@@ -43295,7 +43308,7 @@
     "name": "Shreyansh",
     "handle": "shreyanshmalviy",
     "verified": true,
-    "followers": 1122,
+    "followers": 1118,
     "profile_image": "https://pbs.twimg.com/profile_images/2111932086760382464/f9oTLCBf_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:19:08Z",
@@ -43431,7 +43444,7 @@
     "name": "Shivangi",
     "handle": "shivangitwt",
     "verified": false,
-    "followers": 2823,
+    "followers": 2822,
     "profile_image": "https://pbs.twimg.com/profile_images/2111463315054743552/CT1eVlqK_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:22:05Z",
@@ -43461,7 +43474,7 @@
    "first_seen_utc": "2026-09-11T12:27:15Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 8,
     "found": 0
    }
@@ -43473,7 +43486,7 @@
     "name": "ronnie",
     "handle": "synthascesis",
     "verified": false,
-    "followers": 3862,
+    "followers": 3861,
     "profile_image": "https://pbs.twimg.com/profile_images/2106670967363981312/7ekGQjAa_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:22:31Z",
@@ -43503,7 +43516,7 @@
    "first_seen_utc": "2026-09-11T12:27:15Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -43557,7 +43570,7 @@
     "name": "Nivedita",
     "handle": "Nivivacious",
     "verified": true,
-    "followers": 9426,
+    "followers": 9425,
     "profile_image": "https://pbs.twimg.com/profile_images/2124566176533790720/F66vrhFr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:23:52Z",
@@ -43594,7 +43607,7 @@
     "name": "Saksham",
     "handle": "Saxam_",
     "verified": true,
-    "followers": 1055,
+    "followers": 1075,
     "profile_image": "https://pbs.twimg.com/profile_images/2090850036171358208/JDiw5tUp_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:24:25Z",
@@ -44306,7 +44319,7 @@
     "name": "prajwal",
     "handle": "ph03iA",
     "verified": false,
-    "followers": 1142,
+    "followers": 1141,
     "profile_image": "https://pbs.twimg.com/profile_images/2120110809468788736/fkTCF_2o_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:30:42Z",
@@ -44396,7 +44409,7 @@
     "name": "krupali || chai",
     "handle": "chai_really",
     "verified": true,
-    "followers": 3862,
+    "followers": 3864,
     "profile_image": "https://pbs.twimg.com/profile_images/2069375036113428480/vlMeuOVh_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:31:16Z",
@@ -44426,7 +44439,7 @@
    "first_seen_utc": "2026-09-11T12:37:26Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 6,
     "found": 0
    }
@@ -44724,7 +44737,7 @@
     "name": "SleeplessDev",
     "handle": "SleeplessDev3",
     "verified": false,
-    "followers": 1806,
+    "followers": 1807,
     "profile_image": "https://pbs.twimg.com/profile_images/2100189247215124480/_X_LN5Gh_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:33:07Z",
@@ -44759,7 +44772,7 @@
    "first_seen_utc": "2026-09-11T12:57:54Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -45231,7 +45244,7 @@
     "name": "Anay",
     "handle": "anaylyze",
     "verified": true,
-    "followers": 165,
+    "followers": 164,
     "profile_image": "https://pbs.twimg.com/profile_images/2096919931132780544/Ywfz-M1I_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:39:27Z",
@@ -45654,7 +45667,7 @@
     "name": "Jigyasa",
     "handle": "jigyasa_0203",
     "verified": true,
-    "followers": 2365,
+    "followers": 2364,
     "profile_image": "https://pbs.twimg.com/profile_images/1975823803289616384/jIkog8e3_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:43:52Z",
@@ -45785,7 +45798,7 @@
     "name": "void.",
     "handle": "voidyaps",
     "verified": true,
-    "followers": 73865,
+    "followers": 73866,
     "profile_image": "https://pbs.twimg.com/profile_images/2104971704221171712/nGniggDe_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:44:24Z",
@@ -46497,7 +46510,7 @@
     "name": "Punyakrit",
     "handle": "punyakrit_22",
     "verified": true,
-    "followers": 2264,
+    "followers": 2268,
     "profile_image": "https://pbs.twimg.com/profile_images/2006445285745233920/OPzbhVpS_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:48:28Z",
@@ -46923,7 +46936,7 @@
     "name": "Shubhangi Tiwari",
     "handle": "ShubhangiYaps",
     "verified": true,
-    "followers": 3825,
+    "followers": 3831,
     "profile_image": "https://pbs.twimg.com/profile_images/2045236989356834816/O2gB29j1_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:55:16Z",
@@ -47011,7 +47024,7 @@
     "name": "Jatin",
     "handle": "jatinprajapat29",
     "verified": true,
-    "followers": 6623,
+    "followers": 6608,
     "profile_image": "https://pbs.twimg.com/profile_images/2115622860991639552/MmE4KECn_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:55:43Z",
@@ -47023,7 +47036,7 @@
    "text_raw": "You will disagree but bhopal is the best place for India's Main fable 5.1 buildathon\n\nTeam @sheryians_ are you coming there?\n\n@sarthacksharma",
    "lang": "en",
    "metrics": {
-    "likes": 16,
+    "likes": 15,
     "reposts": 0,
     "replies": 2,
     "quotes": 0,
@@ -48387,7 +48400,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:15:19Z",
@@ -48525,7 +48538,7 @@
     "name": "lab rat",
     "handle": "sh4mcore",
     "verified": false,
-    "followers": 399,
+    "followers": 400,
     "profile_image": "https://pbs.twimg.com/profile_images/2093576902841868289/VjK-8OGt_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:15:55Z",
@@ -49000,7 +49013,7 @@
     "name": "Ankit Jxa",
     "handle": "kingofknowwhere",
     "verified": true,
-    "followers": 13956,
+    "followers": 13962,
     "profile_image": "https://pbs.twimg.com/profile_images/2044273631002537991/ZlnF6ylh_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:20:28Z",
@@ -49121,7 +49134,7 @@
     "name": "SHIVANSHU TIWARI",
     "handle": "SHT4BHARAT",
     "verified": false,
-    "followers": 28,
+    "followers": 27,
     "profile_image": "https://pbs.twimg.com/profile_images/1691276739140624384/KoLY0tEG_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:21:07Z",
@@ -50073,7 +50086,7 @@
     "name": "Vijeth Kumar",
     "handle": "Kuma50531Kumar",
     "verified": true,
-    "followers": 2729,
+    "followers": 2730,
     "profile_image": "https://pbs.twimg.com/profile_images/1762082812990279681/Uz9bETr__400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:35:22Z",
@@ -50807,7 +50820,7 @@
     "name": "Pranami Hayaran",
     "handle": "pranamify",
     "verified": true,
-    "followers": 409,
+    "followers": 408,
     "profile_image": "https://pbs.twimg.com/profile_images/2114793651713064960/ihee_AiO_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:44:29Z",
@@ -51006,7 +51019,7 @@
     "name": "Rohan | Devcon VIII",
     "handle": "Roan0i",
     "verified": false,
-    "followers": 568,
+    "followers": 566,
     "profile_image": "https://pbs.twimg.com/profile_images/2116589548528672770/PMpE3vkv_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:45:41Z",
@@ -51084,7 +51097,7 @@
     "name": "Nisha Anandani",
     "handle": "AnandaniNisha",
     "verified": true,
-    "followers": 11136,
+    "followers": 11139,
     "profile_image": "https://pbs.twimg.com/profile_images/2038606391062200320/uUnubdSc_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:46:11Z",
@@ -51550,7 +51563,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal claude",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -51996,7 +52009,7 @@
     "name": "King Maximus",
     "handle": "Pe4seve9ra5ceup",
     "verified": false,
-    "followers": 3534,
+    "followers": 3538,
     "profile_image": "https://pbs.twimg.com/profile_images/2120926323212484608/ZoMtcNGx_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:56:29Z",
@@ -52717,7 +52730,7 @@
     "name": "V",
     "handle": "v4vihan",
     "verified": true,
-    "followers": 1769,
+    "followers": 1768,
     "profile_image": "https://pbs.twimg.com/profile_images/2118182972595769344/Bv5ip4vc_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:07:36Z",
@@ -53515,7 +53528,7 @@
     "name": "Manoj Ahirwar",
     "handle": "manoj_ahi",
     "verified": true,
-    "followers": 14264,
+    "followers": 14266,
     "profile_image": "https://pbs.twimg.com/profile_images/2000812346642718726/kmLQvI1W_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:21:43Z",
@@ -53651,7 +53664,7 @@
     "name": "aashuu ✦",
     "handle": "warrioraashuu",
     "verified": true,
-    "followers": 2438,
+    "followers": 2436,
     "profile_image": "https://pbs.twimg.com/profile_images/2079642631416786944/Sz1_o4A9_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:23:22Z",
@@ -53893,7 +53906,7 @@
     "name": "melele",
     "handle": "melele129996",
     "verified": false,
-    "followers": 995,
+    "followers": 993,
     "profile_image": "https://pbs.twimg.com/profile_images/2048839591621455872/cri-kxra_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:27:27Z",
@@ -54233,7 +54246,7 @@
     "name": "Krutik • UI Critic",
     "handle": "krutikkkkkkkkk",
     "verified": true,
-    "followers": 2138,
+    "followers": 2139,
     "profile_image": "https://pbs.twimg.com/profile_images/2121131985481744384/8cVa_ZQK_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:34:40Z",
@@ -54635,7 +54648,7 @@
     "name": "AyuX",
     "handle": "ayuszzzz",
     "verified": false,
-    "followers": 775,
+    "followers": 774,
     "profile_image": "https://pbs.twimg.com/profile_images/2116205726997852164/lGvER0WT_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:39:14Z",
@@ -54984,7 +54997,7 @@
     "name": "Priyanshu Priyank",
     "handle": "PriyanshuP1405",
     "verified": true,
-    "followers": 14265,
+    "followers": 14261,
     "profile_image": "https://pbs.twimg.com/profile_images/2075146134495137792/xenm3txG_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:46:51Z",
@@ -55149,7 +55162,7 @@
     "name": "Priyanshu Priyank",
     "handle": "PriyanshuP1405",
     "verified": true,
-    "followers": 14265,
+    "followers": 14261,
     "profile_image": "https://pbs.twimg.com/profile_images/2075146134495137792/xenm3txG_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:50:38Z",
@@ -55161,12 +55174,12 @@
    "text_raw": "Indian tech bros after seeing Bhopal in the list https://t.co/8OZ6y313EU",
    "lang": "en",
    "metrics": {
-    "likes": 1924,
+    "likes": 1923,
     "reposts": 60,
     "replies": 25,
     "quotes": 3,
     "bookmarks": 204,
-    "views": 152049
+    "views": 152050
    },
    "urls": [],
    "hashtags": [],
@@ -55186,7 +55199,7 @@
    "first_seen_utc": "2026-09-11T14:59:53Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 25,
     "found": 0
    }
@@ -55276,7 +55289,7 @@
     "name": "Meet Shah",
     "handle": "meetshah6565",
     "verified": true,
-    "followers": 830,
+    "followers": 826,
     "profile_image": "https://pbs.twimg.com/profile_images/2115147371244105728/AdLbQiCW_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:55:53Z",
@@ -55395,7 +55408,7 @@
     "name": "R2",
     "handle": "r2minusd2",
     "verified": false,
-    "followers": 980,
+    "followers": 979,
     "profile_image": "https://pbs.twimg.com/profile_images/1825220338747154432/Tpa2JiFX_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T15:03:45Z",
@@ -55563,7 +55576,7 @@
     "name": "Akash Ramaiah",
     "handle": "akashramaiah",
     "verified": true,
-    "followers": 394,
+    "followers": 395,
     "profile_image": "https://pbs.twimg.com/profile_images/2125643617045757952/6ZzXVMUX_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T15:05:18Z",
@@ -56066,7 +56079,7 @@
     "name": "www.sidin.co",
     "handle": "sidin",
     "verified": true,
-    "followers": 223298,
+    "followers": 223300,
     "profile_image": "https://pbs.twimg.com/profile_images/1708941045868761088/77-Wvj8d_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T15:24:54Z",
@@ -56569,7 +56582,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal buildathon",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -56611,7 +56624,7 @@
    "first_seen_utc": "2026-09-11T16:01:03Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -56675,7 +56688,7 @@
     "name": "R2",
     "handle": "r2minusd2",
     "verified": false,
-    "followers": 980,
+    "followers": 979,
     "profile_image": "https://pbs.twimg.com/profile_images/1825220338747154432/Tpa2JiFX_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T15:39:33Z",
@@ -57106,7 +57119,7 @@
     "name": "Kay.",
     "handle": "kayareyouokay_",
     "verified": false,
-    "followers": 1248,
+    "followers": 1247,
     "profile_image": "https://pbs.twimg.com/profile_images/2108406552357138433/3UMUdCis_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T15:49:56Z",
@@ -57382,7 +57395,7 @@
     "name": "Tommy",
     "handle": "TommyV_VC",
     "verified": false,
-    "followers": 976,
+    "followers": 980,
     "profile_image": "https://pbs.twimg.com/profile_images/2112764765533769728/I5THyEh6_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T15:55:16Z",
@@ -57429,7 +57442,7 @@
     "name": "Tommy",
     "handle": "TommyV_VC",
     "verified": false,
-    "followers": 976,
+    "followers": 980,
     "profile_image": "https://pbs.twimg.com/profile_images/2112764765533769728/I5THyEh6_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T15:55:16Z",
@@ -57466,7 +57479,7 @@
    "first_seen_utc": "2026-09-11T16:01:03Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -57940,7 +57953,7 @@
     "name": "Skyguy (President of United States of Gujarat)",
     "handle": "freakyskywalker",
     "verified": true,
-    "followers": 810,
+    "followers": 811,
     "profile_image": "https://pbs.twimg.com/profile_images/2115463010915692544/jEWO5giQ_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:03:08Z",
@@ -58110,7 +58123,7 @@
     "name": "shivam",
     "handle": "Shivam675int",
     "verified": true,
-    "followers": 1044,
+    "followers": 1046,
     "profile_image": "https://pbs.twimg.com/profile_images/2039733958934753281/ooUoqva7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:05:37Z",
@@ -58444,7 +58457,7 @@
     "name": "Yash",
     "handle": "hellokittyjaat2",
     "verified": false,
-    "followers": 893,
+    "followers": 897,
     "profile_image": "https://pbs.twimg.com/profile_images/2085151149900849152/d_k4FYMI_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:08:27Z",
@@ -59205,7 +59218,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:19:42Z",
@@ -59420,7 +59433,7 @@
    "first_seen_utc": "2026-09-11T17:13:02Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 5,
     "found": 0
    }
@@ -60215,7 +60228,7 @@
     "name": "geet",
     "handle": "meimepatra",
     "verified": false,
-    "followers": 530,
+    "followers": 529,
     "profile_image": "https://pbs.twimg.com/profile_images/2125941686828441601/S8ewO7j3_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:33:29Z",
@@ -60769,7 +60782,7 @@
     "name": "Ajay Rotti",
     "handle": "ajayrotti",
     "verified": true,
-    "followers": 18867,
+    "followers": 18868,
     "profile_image": "https://pbs.twimg.com/profile_images/1559349144418140160/-nDr-C8p_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:39:32Z",
@@ -61175,7 +61188,7 @@
     "name": "Anurag",
     "handle": "anuragdotdev",
     "verified": true,
-    "followers": 5133,
+    "followers": 5137,
     "profile_image": "https://pbs.twimg.com/profile_images/2075215465509752832/4OGBg48Q_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:45:09Z",
@@ -61297,7 +61310,7 @@
     "name": "Priyanshu Priyank",
     "handle": "PriyanshuP1405",
     "verified": true,
-    "followers": 14265,
+    "followers": 14261,
     "profile_image": "https://pbs.twimg.com/profile_images/2075146134495137792/xenm3txG_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T16:49:34Z",
@@ -62093,7 +62106,7 @@
     "name": "Jay 🦀",
     "handle": "radiumcoders",
     "verified": true,
-    "followers": 547,
+    "followers": 548,
     "profile_image": "https://pbs.twimg.com/profile_images/2122019051845345280/v2-7XVQb_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:09:25Z",
@@ -62772,7 +62785,7 @@
     "name": "Venkateswaran K N",
     "handle": "KVenkat1984",
     "verified": true,
-    "followers": 6647,
+    "followers": 6648,
     "profile_image": "https://pbs.twimg.com/profile_images/1787933102318489600/HfBCGF_O_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:22:03Z",
@@ -63164,7 +63177,7 @@
     "name": "divyansh",
     "handle": "divyansh_1729",
     "verified": true,
-    "followers": 10145,
+    "followers": 10147,
     "profile_image": "https://pbs.twimg.com/profile_images/2033183657842933760/DbiKuIUn_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:29:09Z",
@@ -63373,7 +63386,7 @@
     "name": "Kavir",
     "handle": "kavirkaycee",
     "verified": true,
-    "followers": 5856,
+    "followers": 5855,
     "profile_image": "https://pbs.twimg.com/profile_images/1743585325761560576/ul_C-7rH_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:33:37Z",
@@ -63495,7 +63508,7 @@
     "name": "Jay 🦀",
     "handle": "radiumcoders",
     "verified": true,
-    "followers": 547,
+    "followers": 548,
     "profile_image": "https://pbs.twimg.com/profile_images/2122019051845345280/v2-7XVQb_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:35:03Z",
@@ -64683,7 +64696,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:57:45Z",
@@ -64773,7 +64786,7 @@
     "name": "Rajat",
     "handle": "rajatsandeepsen",
     "verified": false,
-    "followers": 1697,
+    "followers": 1695,
     "profile_image": "https://pbs.twimg.com/profile_images/1994312429157928961/vKCxw-08_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:59:08Z",
@@ -66968,7 +66981,7 @@
     "name": "maithun",
     "handle": "Being_Humor",
     "verified": true,
-    "followers": 466215,
+    "followers": 466210,
     "profile_image": "https://pbs.twimg.com/profile_images/2080356435037483008/L-tzv01X_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T18:37:59Z",
@@ -67093,7 +67106,7 @@
     "name": "Parry",
     "handle": "parrybtw",
     "verified": true,
-    "followers": 988,
+    "followers": 987,
     "profile_image": "https://pbs.twimg.com/profile_images/2087649473602490368/HcXuQC9z_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T18:42:43Z",
@@ -67248,7 +67261,7 @@
     "name": "Prahalad Atreyaa",
     "handle": "prahaladatreyaa",
     "verified": true,
-    "followers": 1473,
+    "followers": 1483,
     "profile_image": "https://pbs.twimg.com/profile_images/2085614258407329792/kgapMpLF_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T18:48:59Z",
@@ -67660,7 +67673,7 @@
     "name": "Siddharth's Echelon",
     "handle": "SiddharthKG7",
     "verified": true,
-    "followers": 27309,
+    "followers": 27314,
     "profile_image": "https://pbs.twimg.com/profile_images/2110504007752118272/SM7AGATH_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T19:02:52Z",
@@ -69390,7 +69403,7 @@
     "name": "Vidhi",
     "handle": "itsvidsss",
     "verified": false,
-    "followers": 3239,
+    "followers": 3236,
     "profile_image": "https://pbs.twimg.com/profile_images/1969323172542758918/F4NfcttA_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T20:07:49Z",
@@ -69925,7 +69938,7 @@
     "name": "Ritik Singh",
     "handle": "bitsbyritik",
     "verified": true,
-    "followers": 1107,
+    "followers": 1104,
     "profile_image": "https://pbs.twimg.com/profile_images/1730974234028220416/Kgp2f7XC_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T20:45:01Z",
@@ -70047,7 +70060,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T20:55:25Z",
@@ -70088,7 +70101,7 @@
     "name": "Sumeet 🎒",
     "handle": "TheCoderShow",
     "verified": true,
-    "followers": 3453,
+    "followers": 3452,
     "profile_image": "https://pbs.twimg.com/profile_images/2074455020951801856/A7L3gDFr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T20:56:25Z",
@@ -70312,7 +70325,7 @@
     "name": "ClaudeDevs",
     "handle": "ClaudeDevs",
     "verified": true,
-    "followers": 874806,
+    "followers": 874920,
     "profile_image": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_400x400.png"
    },
    "created_at_utc": "2026-09-11T21:11:43Z",
@@ -70324,7 +70337,7 @@
    "text_raw": "Join a Fable 5.1 Build Day near you! We'd love to see what you're building.",
    "lang": "en",
    "metrics": {
-    "likes": 1077,
+    "likes": 1079,
     "reposts": 52,
     "replies": 162,
     "quotes": 8,
@@ -70487,7 +70500,7 @@
     "name": "Yash Kapoor",
     "handle": "IamYashKapoor",
     "verified": true,
-    "followers": 1508,
+    "followers": 1507,
     "profile_image": "https://pbs.twimg.com/profile_images/2037833696418668544/u-aFdOXL_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T21:13:28Z",
@@ -70693,7 +70706,7 @@
     "name": "Dr. ʾUstādh ʾAbū Saūce, PhD",
     "handle": "IbnSauce",
     "verified": false,
-    "followers": 5551,
+    "followers": 5552,
     "profile_image": "https://pbs.twimg.com/profile_images/1602059818608590848/kDYAyOsU_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T21:22:29Z",
@@ -71117,7 +71130,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T21:34:16Z",
@@ -71202,7 +71215,7 @@
     "name": "bokensha",
     "handle": "iambokensha",
     "verified": true,
-    "followers": 793,
+    "followers": 788,
     "profile_image": "https://pbs.twimg.com/profile_images/2070142296197152768/OGeD-ZHq_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T21:47:37Z",
@@ -71243,7 +71256,7 @@
     "name": "Sumeet 🎒",
     "handle": "TheCoderShow",
     "verified": true,
-    "followers": 3453,
+    "followers": 3452,
     "profile_image": "https://pbs.twimg.com/profile_images/2074455020951801856/A7L3gDFr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T21:48:32Z",
@@ -71798,7 +71811,7 @@
     "name": "Enthusiastic Bread",
     "handle": "Okay___bye",
     "verified": false,
-    "followers": 5181,
+    "followers": 5179,
     "profile_image": "https://pbs.twimg.com/profile_images/1467562309270708224/Nu5H5sLs_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T22:16:01Z",
@@ -71875,7 +71888,7 @@
     "name": "Vishal Misra",
     "handle": "vishalmisra",
     "verified": false,
-    "followers": 14692,
+    "followers": 14691,
     "profile_image": "https://pbs.twimg.com/profile_images/1765742466169266176/JCgrm0um_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T22:19:24Z",
@@ -71958,7 +71971,7 @@
     "name": "Sumeet 🎒",
     "handle": "TheCoderShow",
     "verified": true,
-    "followers": 3453,
+    "followers": 3452,
     "profile_image": "https://pbs.twimg.com/profile_images/2074455020951801856/A7L3gDFr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T22:20:06Z",
@@ -73355,7 +73368,7 @@
     "name": "Sharad Dubey",
     "handle": "Sharad9Dubey",
     "verified": true,
-    "followers": 57867,
+    "followers": 57870,
     "profile_image": "https://pbs.twimg.com/profile_images/1974391605143498752/M9lTc5IM_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T01:31:34Z",
@@ -73396,7 +73409,7 @@
     "name": "asu",
     "handle": "asupasuyo",
     "verified": true,
-    "followers": 122,
+    "followers": 124,
     "profile_image": "https://pbs.twimg.com/profile_images/2054422812958580737/YqwaeDqp_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T01:38:48Z",
@@ -74192,7 +74205,7 @@
     "name": "delbyte",
     "handle": "delbyte",
     "verified": true,
-    "followers": 619,
+    "followers": 620,
     "profile_image": "https://pbs.twimg.com/profile_images/1900582046214266880/oZwHtotD_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T03:25:54Z",
@@ -74684,7 +74697,7 @@
     "name": "MainHoonShiv",
     "handle": "Shiivansh27",
     "verified": false,
-    "followers": 2713,
+    "followers": 2714,
     "profile_image": "https://pbs.twimg.com/profile_images/2116886322006863872/yWf_8i3T_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T04:11:24Z",
@@ -75089,7 +75102,7 @@
     "name": "Santosh Panda",
     "handle": "santoshpanda",
     "verified": true,
-    "followers": 18725,
+    "followers": 18726,
     "profile_image": "https://pbs.twimg.com/profile_images/2037586073157816320/viYVHK9v_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T04:32:25Z",
@@ -75173,7 +75186,7 @@
     "name": "Anupam Haldkar ",
     "handle": "AnupamHaldkar",
     "verified": true,
-    "followers": 2258,
+    "followers": 2259,
     "profile_image": "https://pbs.twimg.com/profile_images/2044764404819050496/-lWVPZ6e_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T04:36:26Z",
@@ -75826,7 +75839,7 @@
     "name": "Shabab Husain",
     "handle": "shabab_husain__",
     "verified": true,
-    "followers": 1249,
+    "followers": 1248,
     "profile_image": "https://pbs.twimg.com/profile_images/1333448100376047617/t-wc08ze_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T04:50:54Z",
@@ -75950,7 +75963,7 @@
     "name": "Mainak Mukherjee 🇮🇳",
     "handle": "MainakMukh47974",
     "verified": true,
-    "followers": 798,
+    "followers": 797,
     "profile_image": "https://pbs.twimg.com/profile_images/1657079677293322253/QcFji2rC_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T04:52:56Z",
@@ -76561,7 +76574,7 @@
     "name": "Sumeet 🎒",
     "handle": "TheCoderShow",
     "verified": true,
-    "followers": 3453,
+    "followers": 3452,
     "profile_image": "https://pbs.twimg.com/profile_images/2074455020951801856/A7L3gDFr_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T05:00:00Z",
@@ -77478,7 +77491,7 @@
     "name": "R2",
     "handle": "r2minusd2",
     "verified": false,
-    "followers": 980,
+    "followers": 979,
     "profile_image": "https://pbs.twimg.com/profile_images/1825220338747154432/Tpa2JiFX_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T05:18:29Z",
@@ -77930,7 +77943,7 @@
     "name": "Aniket Sahu",
     "handle": "aniketsahu_115",
     "verified": true,
-    "followers": 2700,
+    "followers": 2699,
     "profile_image": "https://pbs.twimg.com/profile_images/1960408714571042816/9T5YQFG4_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T05:43:25Z",
@@ -78307,7 +78320,7 @@
     "name": "Yasir🧋",
     "handle": "yasir_builds",
     "verified": true,
-    "followers": 1594,
+    "followers": 1601,
     "profile_image": "https://pbs.twimg.com/profile_images/2123761311037501440/NL85uLIB_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T05:55:25Z",
@@ -78645,7 +78658,7 @@
     "name": "Muhammad (halal Idli seller)",
     "handle": "Mossad_funds_me",
     "verified": false,
-    "followers": 2680,
+    "followers": 2676,
     "profile_image": "https://pbs.twimg.com/profile_images/2117229986470105088/xQI2J-fV_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T06:03:02Z",
@@ -78886,7 +78899,7 @@
     "name": "Animesh Chouhan",
     "handle": "animeshsingh38",
     "verified": true,
-    "followers": 4958,
+    "followers": 4966,
     "profile_image": "https://pbs.twimg.com/profile_images/2092002968698769409/Z9S4CenT_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T06:07:21Z",
@@ -79220,7 +79233,7 @@
     "name": "Abhishek Pratap Singh",
     "handle": "0xabhi7",
     "verified": false,
-    "followers": 234,
+    "followers": 232,
     "profile_image": "https://pbs.twimg.com/profile_images/2100992130722533377/T4FdMSbZ_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T06:20:12Z",
@@ -79668,7 +79681,7 @@
     "name": "Sebastian Buzdugan",
     "handle": "sebuzdugan",
     "verified": true,
-    "followers": 8969,
+    "followers": 8961,
     "profile_image": "https://pbs.twimg.com/profile_images/2046175959401857025/9mSVXlTr_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T06:35:08Z",
@@ -79964,7 +79977,7 @@
     "name": "sandesh 𓊝",
     "handle": "onceuponahacker",
     "verified": false,
-    "followers": 487,
+    "followers": 492,
     "profile_image": "https://pbs.twimg.com/profile_images/2116151189230452737/BRGqGR8e_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T06:49:43Z",
@@ -80516,7 +80529,7 @@
     "name": "Rohit Singh | Mr. Chartist",
     "handle": "Mr_Chartist",
     "verified": true,
-    "followers": 80263,
+    "followers": 80266,
     "profile_image": "https://pbs.twimg.com/profile_images/2089014066119651328/WOiMcWPd_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T07:27:08Z",
@@ -80768,7 +80781,7 @@
     "name": "Rounak",
     "handle": "rounak131106",
     "verified": false,
-    "followers": 584,
+    "followers": 583,
     "profile_image": "https://pbs.twimg.com/profile_images/2031360256278933504/ZGGaLMNU_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T07:40:05Z",
@@ -81278,7 +81291,7 @@
     "name": "Nehal Mahida",
     "handle": "nehal_mahida",
     "verified": false,
-    "followers": 529,
+    "followers": 526,
     "profile_image": "https://pbs.twimg.com/profile_images/2069001641140043776/2cgtRs4y_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T08:06:58Z",
@@ -81741,7 +81754,7 @@
     "name": "Vinciii",
     "handle": "0Vincii",
     "verified": false,
-    "followers": 614,
+    "followers": 615,
     "profile_image": "https://pbs.twimg.com/profile_images/2113663286403289088/7E8kkZQx_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T08:24:06Z",
@@ -82284,7 +82297,7 @@
     "name": "whodunnit",
     "handle": "coldasbarf",
     "verified": false,
-    "followers": 2247,
+    "followers": 2248,
     "profile_image": "https://pbs.twimg.com/profile_images/1928805956273713155/o3myN4Qh_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T08:49:44Z",
@@ -82550,7 +82563,7 @@
     "name": "ƬⲘ",
     "handle": "tm23twt",
     "verified": false,
-    "followers": 2873,
+    "followers": 2874,
     "profile_image": "https://pbs.twimg.com/profile_images/1957754416821370880/j0mk2iRI_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T08:56:24Z",
@@ -82915,7 +82928,7 @@
     "name": "bumblebeediaries",
     "handle": "bobinsg",
     "verified": false,
-    "followers": 505,
+    "followers": 506,
     "profile_image": "https://pbs.twimg.com/profile_images/2109950599349649409/5X5chUU__400x400.jpg"
    },
    "created_at_utc": "2026-09-12T09:35:44Z",
@@ -83337,7 +83350,7 @@
     "name": "Apoorv",
     "handle": "ApoorvD72358398",
     "verified": true,
-    "followers": 656,
+    "followers": 655,
     "profile_image": "https://pbs.twimg.com/profile_images/1964571703624753152/bO_e-vGp_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T10:04:45Z",
@@ -84410,12 +84423,12 @@
   },
   {
    "id": "2098735288642380121",
-   "url": "https://x.com/rewantrex/status/2098735288642380121",
+   "url": "https://x.com/rewant_goenka/status/2098735288642380121",
    "author": {
-    "name": "Rewant Goenka(agentic arc)",
-    "handle": "rewantrex",
+    "name": "Rewant Goenka",
+    "handle": "rewant_goenka",
     "verified": false,
-    "followers": 91,
+    "followers": 127,
     "profile_image": "https://pbs.twimg.com/profile_images/2112946345460031488/TL50f2rJ_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T11:27:40Z",
@@ -84788,7 +84801,7 @@
     "name": "Piyush",
     "handle": "__Piyushrathore",
     "verified": false,
-    "followers": 1387,
+    "followers": 1386,
     "profile_image": "https://pbs.twimg.com/profile_images/1996314930195394560/MS5dPOQc_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T12:14:29Z",
@@ -85884,7 +85897,7 @@
     "name": "Kedar Vartak",
     "handle": "kdrvrtk",
     "verified": true,
-    "followers": 519,
+    "followers": 518,
     "profile_image": "https://pbs.twimg.com/profile_images/2098383727311429632/kYgE5iq3_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T15:44:49Z",
@@ -86099,8 +86112,8 @@
     "name": "Vaishhh",
     "handle": "svaish610",
     "verified": false,
-    "followers": 907,
-    "profile_image": "https://pbs.twimg.com/profile_images/2121936488938217472/jzlwOWmX_400x400.jpg"
+    "followers": 910,
+    "profile_image": "https://pbs.twimg.com/profile_images/2127466343033384960/_ubf5DgS_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T15:58:54Z",
    "created_at_ist": "2026-09-12 21:28 IST",
@@ -86218,7 +86231,7 @@
     "name": "Sumeet 🎒",
     "handle": "TheCoderShow",
     "verified": true,
-    "followers": 3453,
+    "followers": 3452,
     "profile_image": "https://pbs.twimg.com/profile_images/2074455020951801856/A7L3gDFr_400x400.jpg"
    },
    "created_at_utc": "2026-09-12T16:13:42Z",
@@ -88809,7 +88822,7 @@
     "name": "Kahaan",
     "handle": "PandyaKahaan",
     "verified": true,
-    "followers": 540,
+    "followers": 539,
     "profile_image": "https://pbs.twimg.com/profile_images/2033909630871678976/1OXVx2Pk_400x400.jpg"
    },
    "created_at_utc": "2026-09-13T08:32:17Z",
@@ -89308,7 +89321,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal claude",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 6,
     "found": 0
    }
@@ -90301,7 +90314,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal claude",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -91270,7 +91283,7 @@
     "name": "prakash",
     "handle": "prkxh",
     "verified": false,
-    "followers": 490,
+    "followers": 492,
     "profile_image": "https://pbs.twimg.com/profile_images/2061664799264735233/HtSs00zq_400x400.jpg"
    },
    "created_at_utc": "2026-09-13T21:11:42Z",
@@ -92509,7 +92522,7 @@
     "name": "Rupesh",
     "handle": "Rupesh2202",
     "verified": true,
-    "followers": 5970,
+    "followers": 5996,
     "profile_image": "https://pbs.twimg.com/profile_images/1929981207892373507/QDlv0Isj_400x400.jpg"
    },
    "created_at_utc": "2026-09-14T15:15:42Z",
@@ -93096,7 +93109,7 @@
     "name": "Anmol Agarwal",
     "handle": "tw_anmolagarwal",
     "verified": true,
-    "followers": 48,
+    "followers": 49,
     "profile_image": "https://pbs.twimg.com/profile_images/2098813110958379008/T_Y5x0lm_400x400.jpg"
    },
    "created_at_utc": "2026-09-14T18:18:52Z",
@@ -93592,7 +93605,7 @@
     "name": "Anmol Agarwal",
     "handle": "tw_anmolagarwal",
     "verified": true,
-    "followers": 48,
+    "followers": 49,
     "profile_image": "https://pbs.twimg.com/profile_images/2098813110958379008/T_Y5x0lm_400x400.jpg"
    },
    "created_at_utc": "2026-09-15T11:06:55Z",
@@ -93685,7 +93698,7 @@
     "handle": "TenzyXzy",
     "verified": false,
     "followers": 71,
-    "profile_image": "https://pbs.twimg.com/profile_images/2092169217550557184/6HKtxwnS_400x400.jpg"
+    "profile_image": "https://pbs.twimg.com/profile_images/2127447639704911872/9AKUaFPM_400x400.jpg"
    },
    "created_at_utc": "2026-09-15T15:46:21Z",
    "created_at_ist": "2026-09-15 21:16 IST",
@@ -95526,7 +95539,7 @@
     "name": "Koichi",
     "handle": "fujibee",
     "verified": true,
-    "followers": 4648,
+    "followers": 4650,
     "profile_image": "https://pbs.twimg.com/profile_images/1925841433728008192/hfyfmGhn_400x400.jpg"
    },
    "created_at_utc": "2026-09-17T23:48:38Z",
@@ -95543,7 +95556,7 @@
     "replies": 2,
     "quotes": 1,
     "bookmarks": 3,
-    "views": 1907
+    "views": 1908
    },
    "urls": [
     "https://luma.com/claudesanfranciscobuildday"
@@ -97194,7 +97207,7 @@
     "name": "みぞい",
     "handle": "mizoiAI",
     "verified": true,
-    "followers": 2041,
+    "followers": 2042,
     "profile_image": "https://pbs.twimg.com/profile_images/2079774054568132608/yMX2ynlb_400x400.jpg"
    },
    "created_at_utc": "2026-09-19T04:01:02Z",
@@ -97648,7 +97661,7 @@
     "name": "Pikachu",
     "handle": "Pikachuu619",
     "verified": false,
-    "followers": 1813,
+    "followers": 1814,
     "profile_image": "https://pbs.twimg.com/profile_images/2103711591707684864/VbICUEYp_400x400.jpg"
    },
    "created_at_utc": "2026-09-19T07:31:03Z",
@@ -98634,7 +98647,7 @@
     "name": "Eliron Giny",
     "handle": "eliron_giny",
     "verified": true,
-    "followers": 1618,
+    "followers": 1620,
     "profile_image": "https://pbs.twimg.com/profile_images/2010706781920493568/hlRLSedG_400x400.jpg"
    },
    "created_at_utc": "2026-09-19T12:05:00Z",
@@ -102346,7 +102359,7 @@
    "found_under": "2101660599981679082",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 6,
     "found": 0
    }
@@ -102810,7 +102823,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal claude",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-30T13:09:32Z",
+    "at": "2026-11-30T19:15:44Z",
     "replies": 7,
     "found": 0
    }
@@ -103448,7 +103461,7 @@
     "name": "Sumeet 🎒",
     "handle": "TheCoderShow",
     "verified": true,
-    "followers": 3453,
+    "followers": 3452,
     "profile_image": "https://pbs.twimg.com/profile_images/2074455020951801856/A7L3gDFr_400x400.jpg"
    },
    "created_at_utc": "2026-09-20T12:38:51Z",
@@ -104595,7 +104608,7 @@
     "name": "darryl mathias",
     "handle": "DamnthatsDarryl",
     "verified": false,
-    "followers": 71,
+    "followers": 70,
     "profile_image": "https://pbs.twimg.com/profile_images/2120773323273756673/RKljAT4i_400x400.jpg"
    },
    "created_at_utc": "2026-09-20T15:05:02Z",
@@ -110402,7 +110415,7 @@
     "name": "Devendra Rathore 🇮🇳",
     "handle": "iamofficialdev",
     "verified": true,
-    "followers": 2516,
+    "followers": 2508,
     "profile_image": "https://pbs.twimg.com/profile_images/2108234478271545345/XIPBUFuP_400x400.jpg"
    },
    "created_at_utc": "2026-09-29T11:22:03Z",
@@ -110532,7 +110545,7 @@
     "name": "Ishita Zanje",
     "handle": "dezinish13",
     "verified": false,
-    "followers": 266,
+    "followers": 267,
     "profile_image": "https://pbs.twimg.com/profile_images/2089576163924758528/mQ7qGllj_400x400.jpg"
    },
    "created_at_utc": "2026-09-29T17:14:21Z",
