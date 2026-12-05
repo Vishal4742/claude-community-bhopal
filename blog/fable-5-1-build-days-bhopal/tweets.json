@@ -58,73 +58,64 @@
   "anchor_post_id": "2098138736642933143",
   "keyword": "bhopal",
   "first_captured_at_utc": "2026-09-11T07:12:00Z",
-  "captured_at_utc": "2026-12-05T11:31:00Z",
-  "captured_at_ist": "2026-12-05 17:01 IST",
-  "captured_at_pretty": "5:01 pm IST on December 5",
+  "captured_at_utc": "2026-12-05T11:41:00Z",
+  "captured_at_ist": "2026-12-05 17:11 IST",
+  "captured_at_pretty": "5:11 pm IST on December 5",
   "counts": {
-   "posts_total": 2579,
+   "posts_total": 2580,
    "posts_matching_keyword": 975,
    "authors": 1437,
-   "posts_from_conversations": 1461
+   "posts_from_conversations": 1462
   },
   "expand": {
-   "last_run_utc": "2026-12-05T11:31:03Z",
+   "last_run_utc": "2026-12-05T11:41:17Z",
    "pages_opened": 40,
-   "pages_left": 643,
+   "pages_left": 604,
    "blocked": false,
    "not_posts": [
     "2098138556468490240",
     "2098148039500365824",
+    "2098252640388096000",
     "2098267942333161472",
-    "2098289183123214336",
-    "2098303539386986497",
-    "2098324275740708864",
-    "2098356188601843713",
-    "2098374998541180928",
-    "2098374998566334465",
-    "2098374998570504192",
-    "2098374998578868225",
-    "2098380855412764672",
+    "2098292470576795648",
+    "2098304833329737728",
     "2098383727311429632",
-    "2098423011338862592",
-    "2098475051993665536",
-    "2098529840320438272",
-    "2098646914950647809",
-    "2098657904916332544",
-    "2098694789009231872",
-    "2099572823429627905",
+    "2098427787380212192",
+    "2098440204315144192",
+    "2098654649918377985",
+    "2098793778433916928",
+    "2098797000443781352",
+    "2099517861202931712",
+    "2100562685821865984",
+    "2100819539479203840",
+    "2100852471371640832",
     "2100992130722533377",
-    "2101506498186846208",
-    "2101512404127698944",
-    "2101539475897892864",
-    "2101540399672377344",
-    "2101701226878615552",
-    "2102111915287961600",
-    "2102351249073176576",
+    "2101038027539927040",
+    "2101490730137243648",
+    "2101636370871828480",
+    "2101636459900104704",
+    "2101636506377146368",
+    "2101735371730276353",
     "2104144585656311808",
     "2104971704221171712",
-    "2106442537858912256",
-    "2108234478271545345",
-    "2116056416083652608",
-    "2118325662754967552",
+    "2108226850707435522",
+    "2110699001892986880",
+    "2112670321698603008",
+    "2112764765533769728",
+    "2117290312754475008",
+    "2119003026065416192",
     "2119343626883067904",
     "2119350359072391169",
-    "2119390653742501888",
-    "2121617677395611648",
-    "2122053732620021760",
-    "2122303247289581568",
-    "2123251823465439232",
+    "2122556815913152513",
+    "2122616436371677184",
+    "2123417283762520064",
     "2125532937831825408",
-    "2126018963041902592",
-    "2126412989226156032",
     "2126653866502402049",
     "2127128603611877376",
-    "2127193810258079744",
-    "2127447639704911872",
-    "2127867264770953216",
-    "2128420834364534784",
-    "2128796423302807552",
-    "2129092726595674112"
+    "2127725547715440640",
+    "2127785820409184256",
+    "2128378246123393024",
+    "2128596905462751232"
    ]
   }
  },
@@ -136,7 +127,7 @@
     "name": "Claude",
     "handle": "claudeai",
     "verified": true,
-    "followers": 2136809,
+    "followers": 2136830,
     "profile_image": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T19:57:11Z",
@@ -409,7 +400,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -1294,7 +1285,7 @@
     "name": "Ado",
     "handle": "adocomplete",
     "verified": true,
-    "followers": 39153,
+    "followers": 39152,
     "profile_image": "https://pbs.twimg.com/profile_images/2006485392326004737/EMUfrfo8_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T20:18:46Z",
@@ -1372,7 +1363,7 @@
    "found_under": "2098139068177797211",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -2177,7 +2168,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -2580,7 +2571,7 @@
     "name": "Steven Cheng",
     "handle": "stevencheng",
     "verified": true,
-    "followers": 9760,
+    "followers": 9759,
     "profile_image": "https://pbs.twimg.com/profile_images/2111627348323999744/bkFpiCUy_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T21:13:37Z",
@@ -2697,7 +2688,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -4089,7 +4080,7 @@
     "name": "abhinav (e/acc)",
     "handle": "AbhinavXJ",
     "verified": true,
-    "followers": 41126,
+    "followers": 41147,
     "profile_image": "https://pbs.twimg.com/profile_images/1998929325962457088/W98D3IpW_400x400.jpg"
    },
    "created_at_utc": "2026-09-10T23:23:16Z",
@@ -5058,7 +5049,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -5300,7 +5291,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -7072,7 +7063,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -7120,7 +7111,7 @@
     "name": "Oxygen 💨",
     "handle": "WhateverVishal",
     "verified": true,
-    "followers": 17376,
+    "followers": 17377,
     "profile_image": "https://pbs.twimg.com/profile_images/2106384695252623360/t7X5q9Xr_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T03:34:39Z",
@@ -8102,7 +8093,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -8317,7 +8308,7 @@
     "name": "로그 Logue",
     "handle": "AlexZio00",
     "verified": true,
-    "followers": 12101,
+    "followers": 12100,
     "profile_image": "https://pbs.twimg.com/profile_images/2041438062471979008/Z95yInax_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T04:24:43Z",
@@ -8473,7 +8464,7 @@
    "found_under": "2098244585822806244",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -9133,7 +9124,7 @@
    "found_under": "2098270018228162762",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -9290,7 +9281,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -9678,7 +9669,7 @@
     "name": "Tanay🔳",
     "handle": "TanayVasishtha",
     "verified": true,
-    "followers": 3771,
+    "followers": 3772,
     "profile_image": "https://pbs.twimg.com/profile_images/1933901529888780288/PixFobd4_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:03:21Z",
@@ -10222,7 +10213,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -10729,7 +10720,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -11158,7 +11149,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -11200,7 +11191,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -11537,7 +11528,7 @@
    "found_under": "2098190601644888455",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -11874,7 +11865,7 @@
     "name": "Pragmatic Dev",
     "handle": "_pragmatic_dev",
     "verified": true,
-    "followers": 2931,
+    "followers": 2932,
     "profile_image": "https://pbs.twimg.com/profile_images/2105549330111512576/u4GNUm9Y_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T05:54:32Z",
@@ -12138,7 +12129,7 @@
    "found_under": "2098148045389201461",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -13220,7 +13211,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -13470,7 +13461,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -17265,7 +17256,7 @@
    "first_seen_utc": "2026-09-11T07:25:33Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 2,
     "found": 0
    }
@@ -17683,7 +17674,7 @@
     "name": "Vyom",
     "handle": "HelloVyom",
     "verified": true,
-    "followers": 12805,
+    "followers": 12809,
     "profile_image": "https://pbs.twimg.com/profile_images/2127698485214629888/aT2vIjhQ_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:03:52Z",
@@ -17928,7 +17919,7 @@
     "name": "abhinav (e/acc)",
     "handle": "AbhinavXJ",
     "verified": true,
-    "followers": 41126,
+    "followers": 41147,
     "profile_image": "https://pbs.twimg.com/profile_images/1998929325962457088/W98D3IpW_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:08:30Z",
@@ -20280,7 +20271,7 @@
     "name": "Polash Khan",
     "handle": "polash_ai",
     "verified": true,
-    "followers": 13756,
+    "followers": 13755,
     "profile_image": "https://pbs.twimg.com/profile_images/2076415612491018240/xxWExbAA_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:32:57Z",
@@ -21584,7 +21575,7 @@
     "name": "Deconstruct",
     "handle": "spydenator",
     "verified": true,
-    "followers": 15323,
+    "followers": 15322,
     "profile_image": "https://pbs.twimg.com/profile_images/1705496128165429249/3JMUeU_C_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T07:44:54Z",
@@ -23484,7 +23475,7 @@
     "name": "Shubhangi Gupta",
     "handle": "knowShubhangi",
     "verified": true,
-    "followers": 8300,
+    "followers": 8299,
     "profile_image": "https://pbs.twimg.com/profile_images/2026717870798098432/VCJ_0c_7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:14:28Z",
@@ -24340,7 +24331,7 @@
     "name": "Shubhangi Gupta",
     "handle": "knowShubhangi",
     "verified": true,
-    "followers": 8300,
+    "followers": 8299,
     "profile_image": "https://pbs.twimg.com/profile_images/2026717870798098432/VCJ_0c_7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:19:31Z",
@@ -24865,7 +24856,7 @@
     "name": "Shubhangi Gupta",
     "handle": "knowShubhangi",
     "verified": true,
-    "followers": 8300,
+    "followers": 8299,
     "profile_image": "https://pbs.twimg.com/profile_images/2026717870798098432/VCJ_0c_7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:24:13Z",
@@ -25202,7 +25193,7 @@
     "name": "Shubhangi Gupta",
     "handle": "knowShubhangi",
     "verified": true,
-    "followers": 8300,
+    "followers": 8299,
     "profile_image": "https://pbs.twimg.com/profile_images/2026717870798098432/VCJ_0c_7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:29:20Z",
@@ -25550,7 +25541,7 @@
     "name": "Shubhangi Gupta",
     "handle": "knowShubhangi",
     "verified": true,
-    "followers": 8300,
+    "followers": 8299,
     "profile_image": "https://pbs.twimg.com/profile_images/2026717870798098432/VCJ_0c_7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:32:02Z",
@@ -26702,7 +26693,12 @@
    ],
    "first_seen_utc": "2026-12-05T11:31:03Z",
    "found_under": "2098328047527363036",
-   "matches_keyword": false
+   "matches_keyword": false,
+   "conversation_scan": {
+    "at": "2026-12-05T11:41:17Z",
+    "replies": 1,
+    "found": 1
+   }
   },
   {
    "id": "2098331644495335806",
@@ -26879,6 +26875,50 @@
     "replies": 1,
     "found": 0
    }
+  },
+  {
+   "id": "2098331912255447323",
+   "url": "https://x.com/StatsMerchant/status/2098331912255447323",
+   "author": {
+    "name": "Whoever",
+    "handle": "StatsMerchant",
+    "verified": false,
+    "followers": null,
+    "profile_image": "https://pbs.twimg.com/profile_images/2125532937831825408/9awNYBxP_400x400.jpg"
+   },
+   "created_at_utc": "2026-09-11T08:44:47Z",
+   "created_at_ist": "2026-09-11 14:14 IST",
+   "type": "reply",
+   "in_reply_to": {
+    "handle": "ViditOstwal",
+    "status_id": "2098331353016357120"
+   },
+   "quoted_status_id": null,
+   "text": "@ViditOstwal https://news.bpdata.com/article/fable-5-1-build-days-global-build-days-organized-by-the-10b25774",
+   "text_raw": "@ViditOstwal https://t.co/kToq1IXAQ5",
+   "lang": "qme",
+   "metrics": {
+    "likes": 1,
+    "reposts": null,
+    "replies": 0,
+    "quotes": null,
+    "bookmarks": null,
+    "views": null
+   },
+   "urls": [
+    "https://news.bpdata.com/article/fable-5-1-build-days-global-build-days-organized-by-the-10b25774"
+   ],
+   "hashtags": [],
+   "mentions": [
+    "ViditOstwal"
+   ],
+   "media": [],
+   "in_timelines": [
+    "conversation"
+   ],
+   "first_seen_utc": "2026-12-05T11:41:17Z",
+   "found_under": "2098331353016357120",
+   "matches_keyword": false
   },
   {
    "id": "2098331971793690704",
@@ -28108,7 +28148,7 @@
     "name": "Sreeraj Thayyil 🇮🇳",
     "handle": "astro_sreeraj",
     "verified": false,
-    "followers": 990,
+    "followers": 989,
     "profile_image": "https://pbs.twimg.com/profile_images/1899330969720737792/YB7xAnNx_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:59:54Z",
@@ -28144,7 +28184,7 @@
     "name": "Aditya Kumar Saroj",
     "handle": "AdiKumarSaroj",
     "verified": true,
-    "followers": 4287,
+    "followers": 4288,
     "profile_image": "https://pbs.twimg.com/profile_images/2007438051136679939/FPlFcb-Y_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T08:59:57Z",
@@ -29306,7 +29346,7 @@
     "name": "catman",
     "handle": "catmanyau",
     "verified": true,
-    "followers": 2982,
+    "followers": 2985,
     "profile_image": "https://pbs.twimg.com/profile_images/2052441127328837635/_OTGbd86_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T09:15:08Z",
@@ -36612,7 +36652,7 @@
     "name": "Sneha",
     "handle": "snehanomics",
     "verified": false,
-    "followers": 910,
+    "followers": 911,
     "profile_image": "https://pbs.twimg.com/profile_images/1940677181035646976/3EbkT_jX_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T10:50:09Z",
@@ -38238,7 +38278,7 @@
     "name": "Shubhangi Gupta",
     "handle": "knowShubhangi",
     "verified": true,
-    "followers": 8300,
+    "followers": 8299,
     "profile_image": "https://pbs.twimg.com/profile_images/2026717870798098432/VCJ_0c_7_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T11:04:57Z",
@@ -42737,7 +42777,7 @@
     "name": "Vedanth",
     "handle": "vedanthk_",
     "verified": true,
-    "followers": 1288,
+    "followers": 1289,
     "profile_image": "https://pbs.twimg.com/profile_images/2126918961019396096/HVbkeXLT_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T12:08:32Z",
@@ -50941,7 +50981,7 @@
     "name": "Pranami Hayaran",
     "handle": "pranamify",
     "verified": true,
-    "followers": 477,
+    "followers": 478,
     "profile_image": "https://pbs.twimg.com/profile_images/2114793651713064960/ihee_AiO_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:44:29Z",
@@ -51733,7 +51773,7 @@
     "name": "ほーきー(Hawkie)",
     "handle": "hawkymisc",
     "verified": true,
-    "followers": 2764,
+    "followers": 2763,
     "profile_image": "https://pbs.twimg.com/profile_images/2104202910758494208/0QYXnACh_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T13:52:41Z",
@@ -52602,7 +52642,7 @@
     "name": "Akhil",
     "handle": "theakhilverse",
     "verified": true,
-    "followers": 742,
+    "followers": 743,
     "profile_image": "https://pbs.twimg.com/profile_images/2120543990118539264/3_PoDn7b_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T14:02:52Z",
@@ -53679,7 +53719,7 @@
    "first_seen_utc": "2026-09-11T14:29:31Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-12-04T20:07:31Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -54519,7 +54559,7 @@
    "first_seen_utc": "2026-09-11T14:39:36Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -57551,7 +57591,7 @@
    "first_seen_utc": "2026-09-11T16:01:03Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -63340,7 +63380,7 @@
     "name": "divyansh",
     "handle": "divyansh_1729",
     "verified": true,
-    "followers": 10192,
+    "followers": 10191,
     "profile_image": "https://pbs.twimg.com/profile_images/2127867264770953216/YR9SNHsn_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T17:29:09Z",
@@ -65698,7 +65738,7 @@
    "first_seen_utc": "2026-09-11T18:14:01Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -67424,7 +67464,7 @@
     "name": "Prahalad Atreyaa",
     "handle": "prahaladatreyaa",
     "verified": true,
-    "followers": 1554,
+    "followers": 1555,
     "profile_image": "https://pbs.twimg.com/profile_images/2085614258407329792/kgapMpLF_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T18:48:59Z",
@@ -67535,7 +67575,7 @@
    "first_seen_utc": "2026-09-11T19:05:22Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -70488,7 +70528,7 @@
     "name": "ClaudeDevs",
     "handle": "ClaudeDevs",
     "verified": true,
-    "followers": 880616,
+    "followers": 880624,
     "profile_image": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_400x400.png"
    },
    "created_at_utc": "2026-09-11T21:11:43Z",
@@ -71046,7 +71086,7 @@
     "name": "harshit",
     "handle": "hrstwt",
     "verified": false,
-    "followers": 1021,
+    "followers": 1022,
     "profile_image": "https://pbs.twimg.com/profile_images/2092499046934212610/w_WV9hxc_400x400.jpg"
    },
    "created_at_utc": "2026-09-11T21:26:38Z",
@@ -71803,7 +71843,7 @@
    "found_under": "2098519883214643227",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -72127,7 +72167,7 @@
    "first_seen_utc": "2026-09-11T22:29:26Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -73607,7 +73647,7 @@
    "first_seen_utc": "2026-09-12T01:42:27Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -79144,7 +79184,7 @@
    "first_seen_utc": "2026-09-12T06:19:03Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -81993,7 +82033,7 @@
    "first_seen_utc": "2026-09-12T08:31:03Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -85082,7 +85122,7 @@
    "first_seen_utc": "2026-09-12T12:24:48Z",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -86268,7 +86308,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal claude",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -87431,7 +87471,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal anthropic",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -88145,7 +88185,7 @@
    "first_seen_utc": "2026-09-13T04:33:09Z",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -96091,7 +96131,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal claude",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -96887,9 +96927,9 @@
    "found_via": "nitter.tiekoetter.com search: bhopal fable",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
-    "found": 1
+    "found": 0
    }
   },
   {
@@ -97627,7 +97667,7 @@
    "found_under": "2101178193311134018",
    "matches_keyword": false,
    "conversation_scan": {
-    "at": "2026-11-27T21:13:14Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -100013,7 +100053,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal buildathon",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
@@ -103229,7 +103269,7 @@
    "found_via": "nitter.tiekoetter.com search: bhopal claude",
    "matches_keyword": true,
    "conversation_scan": {
-    "at": "2026-11-27T19:21:20Z",
+    "at": "2026-12-05T11:41:17Z",
     "replies": 3,
     "found": 0
    }
